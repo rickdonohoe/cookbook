@@ -50,7 +50,12 @@
     "notes": [
       "Original no-bake batch retained to fit the tin."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-apricot-and-chocolate-bars.webp",
+      "credit": "BBC Food / Dr Rupy Aujla",
+      "url": "https://www.bbc.co.uk/food/recipes/apricot_and_chocolate_85056"
+    }
   },
   {
     "id": "aubergine-parmigiana",
@@ -123,7 +128,12 @@
     "notes": [
       "Original yield; verified against archived BBC Food recipe PDF."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-aubergine-parmigiana.webp",
+      "credit": "BBC Food / Donal Skehan",
+      "url": "https://www.bbc.co.uk/food/recipes/aubergine_parmigiana_57566"
+    }
   },
   {
     "id": "avocado-and-black-bean-quesadillas",
@@ -252,7 +262,12 @@
     "notes": [
       "Retained original four portions."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-baked-cajun-feta-orzo.webp",
+      "credit": "The Good Bite",
+      "url": "https://www.thegoodbite.co.uk/recipes/baked-cajun-feta-orzo/"
+    }
   },
   {
     "id": "bbq-salmon-bowls-with-mango-avocado-salsa",
@@ -326,7 +341,12 @@
     "notes": [
       "Choose top end of source salmon range for four; dry rice volume converted approximately."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-bbq-salmon-bowls-with-mango-avocado-salsa.webp",
+      "credit": "Pinch of Yum",
+      "url": "https://pinchofyum.com/bbq-salmon-mango-salsa"
+    }
   },
   {
     "id": "best-ever-chocolate-brownies",
@@ -381,7 +401,12 @@
     "notes": [
       "Original baking batch retained to preserve the tin geometry and texture."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-best-ever-chocolate-brownies.webp",
+      "credit": "Good Food / Orlando Murrin",
+      "url": "https://www.bbcgoodfood.com/recipes/best-ever-brownies"
+    }
   },
   {
     "id": "blackened-fish-tacos",
@@ -466,7 +491,12 @@
       "Original yield: 2; scaled to four portions where needed.",
       "Makes 12 tacos; cook the fish in batches as needed."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-blackened-fish-tacos.webp",
+      "credit": "Emily English · So Good Express, p. 147",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "chicken-and-date-koftas",
@@ -550,7 +580,12 @@
     "notes": [
       "Original yield: 4; scaled to four portions where needed."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-chicken-and-date-koftas.webp",
+      "credit": "Emily English · So Good Express, p. 119",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "chicken-and-leek-soup",
@@ -612,7 +647,12 @@
     "notes": [
       "Halved from eight servings; US cup weights approximate."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-chicken-and-leek-soup.webp",
+      "credit": "Craving Home Cooked",
+      "url": "https://cravinghomecooked.com/chicken-and-leek-soup/"
+    }
   },
   {
     "id": "chicken-salad-with-creamy-miso-peanut-sauce",
@@ -680,7 +720,12 @@
     "notes": [
       "Doubled from two; use reduced-salt soy if preferred but original amounts retained."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-chicken-salad-with-creamy-miso-peanut-sauce.webp",
+      "credit": "Delizabeth",
+      "url": "https://delizabeth.com/en/recipe/chicken-salad-with-creamy-miso-peanut-sauce/"
+    }
   },
   {
     "id": "chimichurri",
@@ -818,7 +863,12 @@
       "Original yield: 2; scaled to four portions where needed.",
       "Optional tenderising adds 15–20 minutes."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-chinese-garlic-beef-broccoli-bowls.webp",
+      "credit": "Emily English · So Good Express, p. 108",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "chinese-hot-oil-noodles",
@@ -875,7 +925,12 @@
     "notes": [
       "Scaled from one serving; use four heatproof bowls to distribute the hot oil safely."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-chinese-hot-oil-noodles.webp",
+      "credit": "The Woks of Life",
+      "url": "https://thewoksoflife.com/hot-oil-noodles-you-po-mian/"
+    }
   },
   {
     "id": "creamy-mushroom-and-spinach-gnocchi",
@@ -935,7 +990,12 @@
     "notes": [
       "US cup and ounce conversions are approximate; use shelf-stable gnocchi."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-creamy-mushroom-and-spinach-gnocchi.webp",
+      "credit": "Salt & Lavender",
+      "url": "https://www.saltandlavender.com/creamy-mushroom-spinach-gnocchi/"
+    }
   },
   {
     "id": "creamy-red-pepper-blender-pasta",
@@ -1006,7 +1066,12 @@
     "notes": [
       "Original yield: 2; scaled to four portions where needed."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-creamy-red-pepper-blender-pasta.webp",
+      "credit": "Emily English · So Good Express",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "crispy-baked-chicken-wings",
@@ -1060,7 +1125,12 @@
     "notes": [
       "Original serves four as a snack, not four main courses."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-crispy-baked-chicken-wings.webp",
+      "credit": "The Cookie Rookie",
+      "url": "https://www.thecookierookie.com/simple-spiced-baked-chicken-wings/"
+    }
   },
   {
     "id": "crispy-chilli-beef",
@@ -1142,7 +1212,12 @@
     "notes": [
       "Scaled x4/3. Adapted: 1 onion, 1 pepper and 300 g dry rice for four, where the source quantities were ambiguous or missing. Egg quantity rounded for practicality."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-crispy-chilli-beef.webp",
+      "credit": "The Good Bite",
+      "url": "https://www.thegoodbite.co.uk/recipes/crispy-chilli-beef/"
+    }
   },
   {
     "id": "crispy-gnocchi-puttanesca",
@@ -1209,7 +1284,12 @@
     "notes": [
       "BOSH search result verifies the four-serving ingredient card. Adapted: simmering the sauce on the hob instead of roasting because the source oven temperature was unavailable."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-crispy-gnocchi-puttanesca.webp",
+      "credit": "BOSH!",
+      "url": "https://www.bosh.tv/recipes/crispy-gnocchi-puttanesca"
+    }
   },
   {
     "id": "crispy-rice-bowls-with-coconut-chicken",
@@ -1309,7 +1389,12 @@
     "notes": [
       "Doubled from two bowls; cooked-rice weights and vegetable volume conversions approximate. Use fresh chilled rice that has been cooled promptly and stored safely."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-crispy-rice-bowls-with-coconut-chicken.webp",
+      "credit": "Bad Batch Baking",
+      "url": "https://badbatchbaking.com/crispy-rice-bowls-with-coconut-chicken/"
+    }
   },
   {
     "id": "fragrant-chicken-laksa",
@@ -1374,7 +1459,12 @@
     "notes": [
       "Scaled x2; meal-kit sachet size for peanut butter is unspecified, so the amount is an estimate. Check stock and noodles on packaging."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-fragrant-chicken-laksa.webp",
+      "credit": "HelloFresh",
+      "url": "https://www.hellofresh.co.uk/recipes/fragrant-chicken-laksa-wk44-59b01c7830a03b7fb7310a82"
+    }
   },
   {
     "id": "french-onion-soup",
@@ -1610,7 +1700,12 @@
     "notes": [
       "Retained four portions and tray size."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-gochujang-chicken-noodle-traybake.webp",
+      "credit": "Jamie Oliver",
+      "url": "https://www.jamieoliver.com/recipes/chicken/gochujang-chicken-noodle-traybake"
+    }
   },
   {
     "id": "gochujang-chicken-thighs",
@@ -1668,7 +1763,12 @@
     "notes": [
       "Retained four portions."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-gochujang-chicken-thighs.webp",
+      "credit": "Carmy",
+      "url": "https://carmyy.com/gochujang-chicken-thighs/"
+    }
   },
   {
     "id": "homemade-chicken-ramen",
@@ -1730,7 +1830,12 @@
     "notes": [
       "Scaled x2; use a sufficiently large pan and roast in batches if needed."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-homemade-chicken-ramen.webp",
+      "credit": "Fork Knife Swoon",
+      "url": "https://www.forkknifeswoon.com/simple-homemade-chicken-ramen/"
+    }
   },
   {
     "id": "korean-vegetable-pancakes-yachaejeon",
@@ -1874,7 +1979,12 @@
       "Original yield: 4; scaled to four portions where needed.",
       "Optional shortcut: use about 250 g frozen soffritto instead of the onion, carrots and celery."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-lemon-chicken-soup.webp",
+      "credit": "Emily English · So Good Express, p. 116",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "mary-berry-s-lasagne-al-forno",
@@ -1951,7 +2061,12 @@
     "notes": [
       "Halved from source 6–8 as four moderate portions, retaining lower dish depth and original cooking time as a starting point; check doneness."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-mary-berry-s-lasagne-al-forno.webp",
+      "credit": "BBC Food / Mary Berry",
+      "url": "https://www.bbc.co.uk/food/recipes/mary_berrys_lasagne_al_16923"
+    }
   },
   {
     "id": "minted-cucumber-salad",
@@ -2006,7 +2121,12 @@
     "notes": [
       "Scaled by two thirds from six; original bookmark redirects to updated cucumber salad. Includes 50 minutes draining and resting beyond prep."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-minted-cucumber-salad.webp",
+      "credit": "Once Upon a Chef",
+      "url": "https://www.onceuponachef.com/recipes/minted-cucumber-salad.html"
+    }
   },
   {
     "id": "nearly-restaurant-style-chicken-saag",
@@ -2073,7 +2193,12 @@
     "notes": [
       "Onion volume converted approximately; source leaves some water/oil available to adjust consistency."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-nearly-restaurant-style-chicken-saag.webp",
+      "credit": "Glebe Kitchen",
+      "url": "https://glebekitchen.com/nearly-restaurant-style-chicken-saag-curry/"
+    }
   },
   {
     "id": "pea-and-spinach-pasta",
@@ -2130,7 +2255,12 @@
     "notes": [
       "Cup weights are approximate, especially loosely packed herbs."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-pea-and-spinach-pasta.webp",
+      "credit": "Viva / NZ Herald",
+      "url": "https://www.viva.co.nz/article/food-drink/pea-spinach-pasta-recipe/"
+    }
   },
   {
     "id": "peri-peri-rice-bake",
@@ -2188,7 +2318,12 @@
     "notes": [
       "Source ingredient card lists 1 tbsp rub, but method calls for two. Adapted: 2 tbsp."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-peri-peri-rice-bake.webp",
+      "credit": "The Good Bite",
+      "url": "https://www.thegoodbite.co.uk/recipes/peri-peri-rice-bake/"
+    }
   },
   {
     "id": "quinoa-superfood-salad",
@@ -2256,7 +2391,12 @@
     "notes": [
       "Cup weights are approximate; retain the source water ratio by volume."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-quinoa-superfood-salad.webp",
+      "credit": "Lazy Cat Kitchen",
+      "url": "https://www.lazycatkitchen.com/quinoa-superfood-salad/"
+    }
   },
   {
     "id": "risotto-bianco-tomatoes-basil",
@@ -2323,7 +2463,12 @@
       "Original yield: 2; scaled to four portions where needed.",
       "Use vegetable stock and vegetarian hard cheese for a vegetarian meal. The sauce oil quantity is faithfully scaled from the book; use less if desired."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-risotto-bianco-tomatoes-basil.webp",
+      "credit": "Bosh · The Bristol Cook Book, p. 41 (Meze Publishing, 2016)",
+      "url": "https://www.tgjonesonline.co.uk/product/kate-eddison/the-bristol-cook-book--a-celebration-of-the-amazing-food-and-drink-on-our-doorstep/15508533"
+    }
   },
   {
     "id": "roasted-red-pepper-sweet-potato-and-smoked-paprika-soup",
@@ -2379,7 +2524,12 @@
     "notes": [
       "Scaled x2."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-roasted-red-pepper-sweet-potato-and-smoked-paprika-soup.webp",
+      "credit": "Good Food / Emma Freud",
+      "url": "https://www.bbcgoodfood.com/recipes/roasted-red-pepper-sweet-potato-smoked-paprika-soup"
+    }
   },
   {
     "id": "salt-and-chilli-edamame",
@@ -2429,7 +2579,12 @@
     "notes": [
       "Retained original yield."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-salt-and-chilli-edamame.webp",
+      "credit": "Feast Glorious Feast",
+      "url": "https://feastgloriousfeast.com/salt-chilli-edamame/"
+    }
   },
   {
     "id": "slow-cooker-chicken-burrito-bowls",
@@ -2509,7 +2664,12 @@
     "notes": [
       "Scaled x2/3 and rounded fresh produce; use slow cooker recommended minimum fill."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-slow-cooker-chicken-burrito-bowls.webp",
+      "credit": "A Sweet Pea Chef",
+      "url": "https://www.asweetpeachef.com/slow-cooker-chicken-burrito-bowls/"
+    }
   },
   {
     "id": "slow-cooker-chicken-curry",
@@ -2565,7 +2725,12 @@
     "notes": [
       "Scaled x2/3. Remaining coconut milk can be reserved for another recipe. Check slow cooker minimum fill level."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-slow-cooker-chicken-curry.webp",
+      "credit": "Taming Twins",
+      "url": "https://www.tamingtwins.com/slow-cooker-chicken-curry-recipe/#wprm-recipe-container-9695"
+    }
   },
   {
     "id": "slow-cooker-jambalaya",
@@ -2627,7 +2792,12 @@
     "notes": [
       "Scaled by half. Use a suitably sized slow cooker, ensuring safe minimum fill per the manufacturer. If your crock is too large, make original eight-portion batch."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-slow-cooker-jambalaya.webp",
+      "credit": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/slow-cooker-jambalaya/"
+    }
   },
   {
     "id": "slow-cooker-peanut-miso-chicken-rice",
@@ -2839,7 +3009,12 @@
     "notes": [
       "Original yield: 2; scaled to four portions where needed."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-spicy-chorizo-butter-beans.webp",
+      "credit": "Emily English · So Good Express, p. 138",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "spicy-kimchi-chicken-ramen",
@@ -2896,7 +3071,12 @@
     "notes": [
       "Retained source yield; noodle weights from source recipe tip."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-spicy-kimchi-chicken-ramen.webp",
+      "credit": "BBC Food / Zena Kamgaing",
+      "url": "https://www.bbc.co.uk/food/recipes/spicy_kimchi_chicken_96742"
+    }
   },
   {
     "id": "spicy-tomato-and-spinach-linguine",
@@ -2952,7 +3132,12 @@
     "notes": [
       "Scaled x1.6 from midpoint of the source 2–3 portions; cup weights and rounded quantities approximate."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-spicy-tomato-and-spinach-linguine.webp",
+      "credit": "Tipps in the Kitch",
+      "url": "https://www.tippsinthekitch.com/spicy-tomato-spinach-linguine/"
+    }
   },
   {
     "id": "thai-glass-noodle-salad-with-chicken",
@@ -3014,7 +3199,12 @@
     "notes": [
       "Scaled x0.8. Adapted: the glass noodles and 2½ tbsp dried shrimp after the source gave inconsistent measurements and noodle terms. Adjust heat to taste."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-thai-glass-noodle-salad-with-chicken.webp",
+      "credit": "Simply Suwanee",
+      "url": "https://www.simplysuwanee.com/thai-glass-noodle-recipe-yum-woon-sen/"
+    }
   },
   {
     "id": "thai-style-weeping-steak-bowls",
@@ -3103,7 +3293,12 @@
       "Original yield: 2; scaled to four portions where needed.",
       "The original cooking time does not include the five-minute rest or extra batches."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-thai-style-weeping-steak-bowls.webp",
+      "credit": "Emily English · So Good Express, p. 113",
+      "url": "https://www.emilyenglish.com/"
+    }
   },
   {
     "id": "thai-tom-yum-soup",
@@ -3166,7 +3361,12 @@
     "notes": [
       "Use the source batch as four generous main bowls; mushroom cup conversion approximate."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-thai-tom-yum-soup.webp",
+      "credit": "The Spruce Eats",
+      "url": "https://www.thespruceeats.com/tom-yum-soup-best-3217653"
+    }
   },
   {
     "id": "vegetable-noodle-soup-bowl",
@@ -3226,7 +3426,12 @@
     "notes": [
       "Scaled x2/3; this is a light starter/lunch, not a substantial noodle main."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-vegetable-noodle-soup-bowl.webp",
+      "credit": "BBC Food / Mary Berry",
+      "url": "https://www.bbc.co.uk/food/recipes/vegetable_noodle_soup_97669"
+    }
   },
   {
     "id": "warm-new-potato-salad",
@@ -3278,6 +3483,11 @@
     "notes": [
       "The source timing header differs from the method; follow the method."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "image": {
+      "src": "food-warm-new-potato-salad.webp",
+      "credit": "Good Food",
+      "url": "https://www.bbcgoodfood.com/recipes/warm-potato-salad"
+    }
   }
 ]
