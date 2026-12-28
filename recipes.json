@@ -50,6 +50,7 @@
       "Chill or freeze until firm before slicing."
     ],
     "servingIdeas": [],
+    "rickRating": 6,
     "image": {
       "src": "food-apricot-and-chocolate-bars.webp",
       "credit": "BBC Food / Dr Rupy Aujla",
@@ -269,6 +270,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-baked-cajun-feta-orzo.webp",
       "credit": "The Good Bite",
@@ -347,6 +349,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 10,
     "image": {
       "src": "food-bbq-salmon-bowls-with-mango-avocado-salsa.webp",
       "credit": "Pinch of Yum",
@@ -724,6 +727,7 @@
       "Use reduced-salt soy sauce if preferred."
     ],
     "servingIdeas": [],
+    "rickRating": 9,
     "image": {
       "src": "food-chicken-salad-with-creamy-miso-peanut-sauce.webp",
       "credit": "Delizabeth",
@@ -781,6 +785,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 9,
     "prepMinutes": 8,
     "cookMinutes": 0
   },
@@ -927,6 +932,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-chinese-hot-oil-noodles.webp",
       "credit": "The Woks of Life",
@@ -1128,6 +1134,7 @@
       "Ideal as a snack or as part of a larger meal."
     ],
     "servingIdeas": [],
+    "rickRating": 2,
     "image": {
       "src": "food-crispy-baked-chicken-wings.webp",
       "credit": "The Cookie Rookie",
@@ -1214,6 +1221,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 6,
     "image": {
       "src": "food-crispy-chilli-beef.webp",
       "credit": "The Good Bite",
@@ -1393,6 +1401,7 @@
       "If using cooked rice, cool promptly and refrigerate before use."
     ],
     "servingIdeas": [],
+    "rickRating": 9,
     "image": {
       "src": "food-crispy-rice-bowls-with-coconut-chicken.webp",
       "credit": "Bad Batch Baking",
@@ -1464,6 +1473,7 @@
       "Adjust the peanut butter to taste. Check the stock and noodle packet instructions."
     ],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-fragrant-chicken-laksa.webp",
       "credit": "HelloFresh",
@@ -1533,6 +1543,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 4,
     "prepMinutes": 30,
     "cookMinutes": 95
   },
@@ -1587,6 +1598,7 @@
       "The finished volume depends on the size of the tomatoes."
     ],
     "servingIdeas": [],
+    "rickRating": 8,
     "prepMinutes": 15,
     "cookMinutes": 0
   },
@@ -1767,6 +1779,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 6,
     "image": {
       "src": "food-gochujang-chicken-thighs.webp",
       "credit": "Carmy",
@@ -1835,6 +1848,7 @@
       "Use a large pan or roast the chicken in batches if necessary."
     ],
     "servingIdeas": [],
+    "rickRating": 7,
     "image": {
       "src": "food-homemade-chicken-ramen.webp",
       "credit": "Fork Knife Swoon",
@@ -2129,6 +2143,7 @@
       "Allow 50 minutes for draining and chilling in addition to preparation."
     ],
     "servingIdeas": [],
+    "rickRating": 7,
     "image": {
       "src": "food-minted-cucumber-salad.webp",
       "credit": "Once Upon a Chef",
@@ -2202,6 +2217,7 @@
       "Adjust the sauce consistency with water or stock as needed."
     ],
     "servingIdeas": [],
+    "rickRating": 9,
     "image": {
       "src": "food-nearly-restaurant-style-chicken-saag.webp",
       "credit": "Glebe Kitchen",
@@ -2263,6 +2279,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 7,
     "image": {
       "src": "food-pea-and-spinach-pasta.webp",
       "credit": "Viva / NZ Herald",
@@ -2397,6 +2414,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 10,
     "image": {
       "src": "food-quinoa-superfood-salad.webp",
       "credit": "Lazy Cat Kitchen",
@@ -2470,6 +2488,7 @@
       "Use less olive oil in the tomato topping if preferred."
     ],
     "servingIdeas": [],
+    "rickRating": 10,
     "image": {
       "src": "food-risotto-bianco-tomatoes-basil.webp",
       "credit": "Bosh · The Bristol Cook Book, p. 41 (Meze Publishing, 2016)",
@@ -2530,6 +2549,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 10,
     "image": {
       "src": "food-roasted-red-pepper-sweet-potato-and-smoked-paprika-soup.webp",
       "credit": "Good Food / Emma Freud",
@@ -2584,6 +2604,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-salt-and-chilli-edamame.webp",
       "credit": "Feast Glorious Feast",
@@ -2670,6 +2691,7 @@
       "Check the minimum fill level recommended for your slow cooker."
     ],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-slow-cooker-chicken-burrito-bowls.webp",
       "credit": "A Sweet Pea Chef",
@@ -2732,6 +2754,7 @@
       "Check the minimum fill level recommended for your slow cooker."
     ],
     "servingIdeas": [],
+    "rickRating": 9,
     "image": {
       "src": "food-slow-cooker-chicken-curry.webp",
       "credit": "Taming Twins",
@@ -2876,6 +2899,7 @@
     "servingIdeas": [
       "Serve with rice, in wraps or on salads."
     ],
+    "rickRating": 6,
     "prepMinutes": null,
     "cookMinutes": null,
     "totalLabel": "3–4 hr on high or 4–5 hr on low"
@@ -2948,6 +2972,7 @@
     "servingIdeas": [
       "Serve with rice, in wraps or on salads."
     ],
+    "rickRating": 6,
     "prepMinutes": null,
     "cookMinutes": null,
     "totalLabel": "4 hr 15 min+ (slow cooker)"
@@ -3369,6 +3394,7 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 8,
     "image": {
       "src": "food-thai-tom-yum-soup.webp",
       "credit": "The Spruce Eats",
@@ -3435,6 +3461,7 @@
       "A light lunch or starter. Make the broth in advance if desired, but add noodles and pak choi just before serving."
     ],
     "servingIdeas": [],
+    "rickRating": 7,
     "image": {
       "src": "food-vegetable-noodle-soup-bowl.webp",
       "credit": "BBC Food / Mary Berry",
@@ -3496,6 +3523,7 @@
       "Rest the dressed potatoes for 15 minutes before serving."
     ],
     "servingIdeas": [],
+    "rickRating": 5,
     "image": {
       "src": "food-warm-new-potato-salad.webp",
       "credit": "Good Food",

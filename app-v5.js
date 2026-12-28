@@ -17,8 +17,8 @@ const count=c=>c==='all'?recipes.length:recipes.filter(r=>r.category===c).length
 const route=r=>'#recipe/'+encodeURIComponent(r.id);
 const orientation=wh=>!wh||!wh[1]?'unknown':wh[0]/wh[1]<.90?'portrait':wh[0]/wh[1]>1.25?'landscape':'square';
 const orientationFor=r=>r.image?orientation(sizes[r.image.src]):'none';
-function imageTag(r,eager=false){if(!r.image)return '';const wh=sizes[r.image.src];return '<img src="'+esc(r.image.src)+'" alt="'+esc(r.title)+'" '+(wh?'width="'+wh[0]+'" height="'+wh[1]+'" ':'')+'loading="'+(eager?'eager':'lazy')+'" decoding="async">'}
-function imageLink(r,className='thumb',eager=false){return r.image?'<a class="'+className+' '+orientationFor(r)+'" href="'+route(r)+'" tabindex="-1" aria-hidden="true">'+imageTag(r,eager)+'</a>':''}
+function imageTag(r,eager=false,preview=false){if(!r.image)return '';const wh=sizes[r.image.src],thumb=preview&&wh?.length>=4,src=thumb?'thumb-'+r.image.src:r.image.src;return '<img src="'+esc(src)+'" alt="'+esc(r.title)+'" '+(wh?'width="'+(thumb?wh[2]:wh[0])+'" height="'+(thumb?wh[3]:wh[1])+'" ':'')+'loading="'+(eager?'eager':'lazy')+'" decoding="async"'+(eager?' fetchpriority="high"':'')+'>'}
+function imageLink(r,className='thumb',eager=false){return r.image?'<a class="'+className+' '+orientationFor(r)+'" href="'+route(r)+'" tabindex="-1" aria-hidden="true">'+imageTag(r,eager,!eager)+'</a>':''}
 function detailPhoto(r){if(!r.image)return '';const sameCredit=r.image.url===r.source.links?.[0]?.url||r.image.credit===r.source.name||r.image.credit?.startsWith(r.source.name+' · ');return '<figure class="recipe-photo '+orientationFor(r)+'">'+imageTag(r,true)+(sameCredit?'':'<figcaption>Photo: '+(r.image.url?external(r.image.url,r.image.credit):esc(r.image.credit))+'</figcaption>')+'</figure>'}
 function titleLink(r){return '<a class="recipe-link" href="'+route(r)+'">'+esc(r.title)+'</a>'}
 function meta(r){return '<div class="meta">'+(shortTime(r)?'<span>'+esc(shortTime(r))+'</span>':'')+'<span>'+esc(r.yield)+'</span>'+(r.nutrition.protein!=null?'<span>'+esc(r.nutrition.protein)+'g protein</span>':'')+'</div>'}
@@ -32,6 +32,7 @@ function contents(){
 }
 function feature(r,cl='feature-recipe'){return r?'<article class="'+cl+' '+orientationFor(r)+'">'+imageLink(r,'feature-image',true)+'<div class="feature-caption"><h2>'+titleLink(r)+'</h2>'+meta(r)+source(r)+owner(r)+'</div></article>':''}
 function landing(){
+ if(design==="market")return '<section class="landing">'+contents()+'</section>';
  const laksa=byId('fragrant-chicken-laksa')||recipes.find(r=>r.image),salad=byId('thai-glass-noodle-salad-with-chicken')||recipes.find(r=>r.image&&orientationFor(r)==='portrait');
  return '<section class="landing"><div class="landing-feature">'+feature(laksa)+'</div>'+contents()+'<div class="landing-duo">'+feature(laksa,'duo-wide')+feature(salad,'duo-tall')+'</div></section>';
 }
