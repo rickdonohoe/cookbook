@@ -1,0 +1,3283 @@
+[
+  {
+    "id": "apricot-and-chocolate-bars",
+    "title": "Apricot and chocolate bars",
+    "category": "desserts",
+    "yield": "16 bars",
+    "servings": null,
+    "totalMinutes": null,
+    "timing": "Cook: 0 min",
+    "tags": [
+      "snack",
+      "no-bake",
+      "vegan"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "150 g mixed nuts, roughly chopped",
+          "150 g ready-to-eat dried apricots, quartered",
+          "200 g soft pitted dates, quartered",
+          "50 g coconut oil",
+          "3 tbsp cocoa powder",
+          "3 tbsp mixed seeds"
+        ]
+      }
+    ],
+    "method": [
+      "Line a 20 cm square tin with overhanging cling film.",
+      "Pulse nuts until finely chopped but still textured; set aside. Process apricots and dates to a rough paste.",
+      "Return nuts, add coconut oil, cocoa and seeds. Blend until cohesive, scraping down if needed.",
+      "Press evenly into tin, cover with the film and freeze 30–60 minutes to firm. Unwrap and cut into 16; keep refrigerated in a covered container."
+    ],
+    "nutrition": {
+      "kcal": 170,
+      "protein": 4,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per bar (1 of 16)."
+    },
+    "source": {
+      "name": "BBC Food / Dr Rupy Aujla",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbc.co.uk/food/recipes/apricot_and_chocolate_85056"
+        }
+      ]
+    },
+    "notes": [
+      "Original no-bake batch retained to fit the tin."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "aubergine-parmigiana",
+    "title": "Aubergine parmigiana",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "Italian",
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "name": "Bake",
+        "items": [
+          "2 large aubergines, sliced 5 mm thick",
+          "2 tbsp olive oil",
+          "100 g ricotta",
+          "100 g Parmesan or vegetarian hard cheese, grated",
+          "100 g mozzarella, sliced",
+          "salt and pepper"
+        ]
+      },
+      {
+        "name": "Tomato sauce",
+        "items": [
+          "2 garlic cloves, chopped",
+          "1 red onion, chopped",
+          "splash olive oil",
+          "2 x 400 g tins chopped tomatoes",
+          "2 tsp dried oregano",
+          "125 ml red wine"
+        ]
+      },
+      {
+        "name": "Salad",
+        "items": [
+          "Italian salad leaves",
+          "3 tbsp olive oil",
+          "1 tbsp sherry vinegar",
+          "1 tsp Dijon mustard"
+        ]
+      }
+    ],
+    "method": [
+      "Brush aubergine slices with oil and griddle briefly on each side until lightly coloured.",
+      "Soften the onion and garlic in oil, then simmer with tomatoes, oregano and wine for 15 minutes.",
+      "Heat oven to 220°C (200°C fan). Layer tomato sauce, aubergine, more sauce, ricotta and Parmesan in a roasting dish, seasoning as you go.",
+      "Finish with mozzarella and remaining Parmesan; bake 25 minutes.",
+      "Whisk salad dressing, season, and toss with leaves just before serving."
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": 20,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "BBC Food / Donal Skehan",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbc.co.uk/food/recipes/aubergine_parmigiana_57566"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield; verified against archived BBC Food recipe PDF."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "avocado-and-black-bean-quesadillas",
+    "title": "Avocado and black bean quesadillas",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 25,
+    "timing": "Prep: 10 min, Cook: 15 min, Total: 25 min",
+    "tags": [
+      "Mexican",
+      "vegetarian",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "Avocado mash",
+        "items": [
+          "2 large or 3 small avocados",
+          "juice of ½ lime",
+          "pinch sea salt"
+        ]
+      },
+      {
+        "name": "Filling",
+        "items": [
+          "2 tbsp olive oil, divided",
+          "150 g sliced red onion (approx.)",
+          "½ tsp kosher salt",
+          "1½ tsp cumin",
+          "1½ tsp dried oregano",
+          "¾ tsp ground coriander",
+          "½ red/yellow/orange pepper, diced",
+          "juice of ½ lime",
+          "1 x 400 g tin black beans, drained",
+          "4 x 20 cm flour tortillas",
+          "120 g queso fresco or a mild crumbling cheese (approx.)",
+          "110 g mature Cheddar, grated (approx.)"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "soured cream",
+          "fresh salsa"
+        ]
+      }
+    ],
+    "method": [
+      "Mash avocado with lime and salt, leaving some texture.",
+      "Fry onion in half the oil for 3–4 minutes; stir in the spices and add pepper for 3 minutes. Add lime and beans and heat for 2 minutes.",
+      "Warm a tortilla on both sides in a lightly oiled pan. Layer one side with filling, avocado and cheese; fold over and cook 2–3 minutes per side until crisp and melted.",
+      "Repeat and serve sliced with soured cream and salsa."
+    ],
+    "nutrition": {
+      "kcal": 615,
+      "protein": 22,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes medium flour tortillas and about 300 g avocado flesh in total; excludes optional accompaniments. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Simply Recipes",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.simplyrecipes.com/recipes/easy_avocado_and_black_bean_quesadillas/"
+        }
+      ]
+    },
+    "notes": [
+      "Original four portions; cheese and onion volume conversions approximate. Queso fresco substitution optional."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "baked-cajun-feta-orzo",
+    "title": "Baked Cajun feta orzo",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "Cook: 30 min",
+    "tags": [
+      "Cajun",
+      "pasta",
+      "bake"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "400 g chicken breasts (3 small)",
+          "½ tbsp extra virgin olive oil",
+          "1 tbsp Cajun seasoning",
+          "150 g feta",
+          "100 g cherry tomatoes",
+          "300 g orzo",
+          "handful spinach",
+          "handful chopped basil"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 180°C (160°C fan approximation). Place chicken and feta in a large baking dish; drizzle oil and season with Cajun spice. Add tomatoes and bake 20 minutes.",
+      "Mix spinach into tomato juices and bake another 10 minutes, ensuring the chicken is cooked through.",
+      "Boil orzo until al dente and drain. Rinse cold as in the original.",
+      "Mash feta and tomatoes, shred chicken, and mix through orzo and basil. Season to taste."
+    ],
+    "nutrition": {
+      "kcal": 500,
+      "protein": 37,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes dry orzo, chicken breast and feta. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Good Bite",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.thegoodbite.co.uk/recipes/baked-cajun-feta-orzo/"
+        }
+      ]
+    },
+    "notes": [
+      "Retained original four portions."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "bbq-salmon-bowls-with-mango-avocado-salsa",
+    "title": "BBQ salmon bowls with mango avocado salsa",
+    "category": "seafood",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 25,
+    "timing": "Prep: 15 min, Cook: 10 min, Total: 25 min",
+    "tags": [
+      "rice",
+      "bowls",
+      "salsa"
+    ],
+    "ingredients": [
+      {
+        "name": "Salmon",
+        "items": [
+          "900 g salmon fillet (or 4 fillets)",
+          "2 tbsp brown sugar",
+          "2 tsp smoked paprika",
+          "2 tsp onion powder",
+          "1 tsp garlic powder",
+          "½ tsp chilli powder",
+          "½ tsp kosher salt, or to taste",
+          "2 tbsp olive oil"
+        ]
+      },
+      {
+        "name": "Salsa",
+        "items": [
+          "2 mangoes, diced",
+          "1 avocado, diced",
+          "8 g coriander, chopped (approx.)",
+          "40 g red onion, minced (approx.)",
+          "½ jalapeño, minced (optional)",
+          "1 tsp honey",
+          "2 tbsp lime juice and 1 tsp lime zest",
+          "salt"
+        ]
+      },
+      {
+        "name": "Rice",
+        "items": [
+          "280 g dry rice (approx.)"
+        ]
+      }
+    ],
+    "method": [
+      "Combine salsa ingredients and season. Cook rice per packet.",
+      "Heat oven to 245°C (225°C fan approximation) and line a baking tray. Mix the spices and oil; rub over salmon, skin-side down.",
+      "Roast 6–12 minutes, checking for cooked-through, flaking fish; thickness determines timing.",
+      "Serve portions of salmon over rice with salsa."
+    ],
+    "nutrition": {
+      "kcal": 930,
+      "protein": 52,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes rice, full salmon quantity, mango and avocado salsa. Fruit sizes and salmon fat content vary. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Pinch of Yum",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://pinchofyum.com/bbq-salmon-mango-salsa"
+        }
+      ]
+    },
+    "notes": [
+      "Choose top end of source salmon range for four; dry rice volume converted approximately."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "best-ever-chocolate-brownies",
+    "title": "Best ever chocolate brownies",
+    "category": "desserts",
+    "yield": "16 squares",
+    "servings": null,
+    "totalMinutes": 60,
+    "timing": "Prep: 25 min, Cook: 35 min",
+    "tags": [
+      "baking",
+      "chocolate"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "185 g unsalted butter",
+          "185 g dark chocolate",
+          "85 g plain flour",
+          "40 g cocoa powder",
+          "50 g white chocolate",
+          "50 g milk chocolate",
+          "3 large eggs",
+          "275 g golden caster sugar"
+        ]
+      }
+    ],
+    "method": [
+      "Melt butter and dark chocolate over gently simmering water without letting the bowl touch it; cool to room temperature.",
+      "Set the oven to 180°C (160°C fan) and line a shallow 20 cm square tin.",
+      "Sift the flour and cocoa; chop the other chocolate into chunks.",
+      "Whisk eggs and sugar until pale, doubled and thick enough to leave a brief trail. Fold in the cooled melted chocolate, then the dry ingredients and chunks, taking care not to deflate the mixture.",
+      "Level in the tin. Check at 25 minutes and bake a little longer if the centre still wobbles; the top should be shiny and papery. Cool fully in the tin before slicing."
+    ],
+    "nutrition": {
+      "kcal": 285,
+      "protein": 4,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One of 16 squares; includes all chocolate, butter and sugar. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Good Food / Orlando Murrin",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbcgoodfood.com/recipes/best-ever-brownies"
+        }
+      ]
+    },
+    "notes": [
+      "Original baking batch retained to preserve the tin geometry and texture."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "blackened-fish-tacos",
+    "title": "Blackened fish tacos with mango salsa",
+    "category": "seafood",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 14,
+    "timing": "Prep: 8 min, Cook: 6 min, Total: 14 min",
+    "tags": [
+      "Mexican-inspired",
+      "tacos",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "2 tsp smoked paprika",
+          "1 tsp ground cumin",
+          "2 tsp garlic granules",
+          "1 tsp sugar",
+          "½ tsp cayenne pepper (optional)",
+          "500 g white fish fillets, e.g. cod or haddock",
+          "2 tsp olive oil",
+          "12 small corn tortillas",
+          "Salt and black pepper"
+        ]
+      },
+      {
+        "name": "Mango salsa",
+        "items": [
+          "300 g ripe mango, diced",
+          "200 g ripe avocado, diced",
+          "1 small red onion, finely chopped",
+          "1 red chilli, finely chopped (optional)",
+          "Zest and juice of 2 limes",
+          "2 tsp honey",
+          "2 large handfuls coriander, chopped"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "Greek yoghurt",
+          "Lime wedges and feta (optional)"
+        ]
+      }
+    ],
+    "method": [
+      "Combine spices, sugar and seasoning. Rub fish with oil, then coat with the spice mixture.",
+      "Gently toss salsa ingredients together and season.",
+      "Heat a non-stick frying or griddle pan on high. Cook fish for about 3 minutes per side until charred and cooked through.",
+      "Warm the tortillas in a dry frying pan until pliable and lightly coloured.",
+      "Add yoghurt, flaked fish and salsa to each tortilla. Finish with optional lime and feta."
+    ],
+    "nutrition": {
+      "kcal": 493,
+      "protein": 31,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo; excludes optional toppings."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 147",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed.",
+      "Makes 12 tacos; cook the fish in batches as needed."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chicken-and-date-koftas",
+    "title": "Chicken and date koftas with garlic yoghurt and butter bean tomato salad",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 22,
+    "timing": "Prep: 10 min, Cook: 12 min, Total: 22 min",
+    "tags": [
+      "Middle Eastern-inspired",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "name": "Koftas",
+        "items": [
+          "6 Medjool dates, pitted",
+          "1 small red onion, roughly chopped",
+          "1 tsp garlic granules",
+          "Small handful parsley",
+          "Small handful coriander",
+          "500 g chicken mince (5% fat)",
+          "1½ tbsp Middle Eastern or Moroccan spice blend (ras el hanout or baharat)",
+          "Olive oil, for brushing",
+          "Salt and black pepper"
+        ]
+      },
+      {
+        "name": "Garlic yoghurt",
+        "items": [
+          "200 g Greek yoghurt",
+          "½ tsp garlic granules",
+          "Pinch of salt"
+        ]
+      },
+      {
+        "name": "Butter bean and tomato salad",
+        "items": [
+          "1 x 400 g tin butter beans, drained and rinsed",
+          "200 g cherry tomatoes, halved",
+          "1 tbsp olive oil",
+          "Juice of ½ lemon, plus wedges to serve",
+          "Small handful parsley",
+          "Salt and black pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 220°C/200°C fan, the grill to high, or air fryer to 200°C.",
+      "Pulse dates, onion, garlic granules and herbs in a food processor. Mix with chicken mince, spice blend, salt and pepper. Form 12 small koftas.",
+      "Arrange on a lined tray and brush with oil. Bake 10–12 minutes, or grill/air-fry 8–10 minutes, turning halfway, until fully cooked.",
+      "Stir the garlic yoghurt ingredients together.",
+      "Toss the butter beans, tomatoes, olive oil, lemon juice, parsley and seasoning.",
+      "Serve three koftas per person alongside the yoghurt, salad and lemon wedges."
+    ],
+    "nutrition": {
+      "kcal": 464,
+      "protein": 34,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo, including the yoghurt and salad."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 119",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 4; scaled to four portions where needed."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chicken-and-leek-soup",
+    "title": "Chicken and leek soup",
+    "category": "soups",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 45,
+    "timing": "Prep: 15 min, Cook: 30 min, Total: 45 min",
+    "tags": [
+      "soup",
+      "chicken",
+      "pasta"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "1½ tsp butter",
+          "1½ tsp olive oil",
+          "1 large leek, cleaned and sliced",
+          "1 carrot, diced",
+          "1 celery stick, diced",
+          "3 garlic cloves, minced",
+          "1½ tsp Italian seasoning",
+          "salt and pepper",
+          "960 ml chicken stock (or 720 ml stock plus 240 ml water)",
+          "½ tsp chicken stock powder",
+          "90 g ditalini pasta (approx.)",
+          "juice of ½–1 lemon",
+          "shredded meat from ½ ready-cooked rotisserie chicken",
+          "30 g spinach (approx.)",
+          "45 g freshly grated Parmesan (approx.)",
+          "fresh dill"
+        ]
+      }
+    ],
+    "method": [
+      "Fry leek, carrot and celery in butter and oil for 5–7 minutes, then add garlic for 1–2 minutes. Add herbs and seasonings for a minute.",
+      "Pour in stock and stock powder, bring to boil, add pasta and simmer 8–10 minutes.",
+      "Add lemon, chicken and spinach, simmer 2–3 minutes until piping hot. Mix in cheese and dill and season to taste."
+    ],
+    "nutrition": {
+      "kcal": 359,
+      "protein": 34,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Craving Home Cooked",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://cravinghomecooked.com/chicken-and-leek-soup/"
+        }
+      ]
+    },
+    "notes": [
+      "Halved from eight servings; US cup weights approximate."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chicken-salad-with-creamy-miso-peanut-sauce",
+    "title": "Chicken salad with creamy miso peanut sauce",
+    "category": "salads",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 20,
+    "timing": "Total: 20 min",
+    "tags": [
+      "Asian-inspired",
+      "peanut",
+      "salad"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "8 chicken thighs",
+          "olive oil",
+          "chilli flakes, salt and pepper",
+          "2 heads butter lettuce",
+          "2 handfuls mint",
+          "2 handfuls coriander",
+          "4 spring onions, finely sliced",
+          "red chillies, sliced to taste",
+          "toasted sesame seeds"
+        ]
+      },
+      {
+        "name": "Sauce",
+        "items": [
+          "6 tbsp peanut butter",
+          "4 tbsp white miso",
+          "4 tbsp soy sauce",
+          "2 tsp honey",
+          "2 garlic cloves, minced",
+          "2 jalapeños, deseeded",
+          "juice of 2 limes",
+          "water to thin"
+        ]
+      }
+    ],
+    "method": [
+      "Blend sauce ingredients, adding water a spoonful at a time until pourable.",
+      "Season chicken with oil, chilli and salt and pepper; grill until browned and fully cooked.",
+      "Combine washed lettuce, herbs and spring onion. Slice chicken and add, drizzle over dressing, finish with sesame and chilli."
+    ],
+    "nutrition": {
+      "kcal": 570,
+      "protein": 45,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes 800 g total edible boneless skinless thigh meat and includes the peanut dressing. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Delizabeth",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://delizabeth.com/en/recipe/chicken-salad-with-creamy-miso-peanut-sauce/"
+        }
+      ]
+    },
+    "notes": [
+      "Doubled from two; use reduced-salt soy if preferred but original amounts retained."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chimichurri",
+    "title": "Chimichurri",
+    "category": "sauces",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 8,
+    "timing": "Prep: 8 min, Cook: 0 min, Total: 8 min",
+    "tags": [
+      "Argentinian",
+      "sauce",
+      "no-cook"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "60 g flat-leaf parsley, thick stems removed (approx.)",
+          "3–4 garlic cloves",
+          "2 tbsp fresh oregano leaves or 2 tsp dried",
+          "80 ml extra virgin olive oil",
+          "2 tbsp red or white wine vinegar",
+          "½ tsp sea salt",
+          "⅛ tsp black pepper",
+          "¼ tsp chilli flakes"
+        ]
+      }
+    ],
+    "method": [
+      "Finely chop parsley, oregano and garlic (or pulse briefly).",
+      "Combine with the oil, vinegar and seasonings; adjust to taste. Serve at room temperature."
+    ],
+    "nutrition": {
+      "kcal": 175,
+      "protein": 1,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the saved sauce batch, including all olive oil; not a main meal. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Simply Recipes",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.simplyrecipes.com/recipes/chimichurri/"
+        }
+      ]
+    },
+    "notes": [
+      "Retained original sauce yield; parsley is a packed-cup conversion."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chinese-garlic-beef-broccoli-bowls",
+    "title": "Chinese takeaway-style garlic beef and broccoli bowls",
+    "category": "beef",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 15,
+    "timing": "Prep: 5 min, Cook: 10 min, Total: 15 min",
+    "tags": [
+      "Chinese-inspired",
+      "stir-fry",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "Sauce",
+        "items": [
+          "4 tbsp reduced-salt light soy sauce",
+          "2 tbsp oyster sauce",
+          "2 tsp honey",
+          "2 tsp sesame oil",
+          "2 tsp cornflour",
+          "6 tbsp water"
+        ]
+      },
+      {
+        "name": "Beef and rice",
+        "items": [
+          "Oil, for cooking",
+          "500 g lean beef steak (rump or sirloin), thinly sliced",
+          "400 g broccoli florets",
+          "4 garlic cloves, minced",
+          "4 spring onions, sliced",
+          "2 x 250 g pouches cooked rice (brown, jasmine or basmati)",
+          "Sesame seeds (optional)"
+        ]
+      },
+      {
+        "name": "Optional tenderising marinade",
+        "items": [
+          "1 tsp bicarbonate of soda",
+          "2 tsp light soy sauce",
+          "2 tsp cornflour",
+          "2 tsp water"
+        ]
+      }
+    ],
+    "method": [
+      "If tenderising, toss beef in the optional marinade for 15–20 minutes, rinse and pat dry.",
+      "Stir the sauce ingredients together.",
+      "Heat a large wok with a little oil and sear beef strips over high heat for 1–2 minutes in batches. Remove.",
+      "Steam-fry broccoli with a splash of water and the lid on for 2–3 minutes. Add garlic and fry 30 seconds.",
+      "Return beef and add sauce. Stir-fry 1–2 minutes until coated and thickened, then mix in most spring onions.",
+      "Heat the rice to packet instructions, divide into bowls and add beef, broccoli, remaining onions and optional sesame seeds."
+    ],
+    "nutrition": {
+      "kcal": 480,
+      "protein": 37,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 108",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed.",
+      "Optional tenderising adds 15–20 minutes."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "chinese-hot-oil-noodles",
+    "title": "Chinese hot oil noodles",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 15,
+    "timing": "Prep: 5 min, Cook: 10 min, Total: 15 min",
+    "tags": [
+      "Chinese",
+      "noodles",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "450 g dried wheat noodles",
+          "4 handfuls leafy greens (pak choi or spinach)",
+          "4 tsp light soy sauce",
+          "4 tsp dark soy sauce",
+          "2 tsp Chinese black vinegar",
+          "chilli flakes to taste",
+          "salt to taste",
+          "chopped spring onions",
+          "chopped coriander",
+          "8 garlic cloves, minced",
+          "10 tbsp vegetable oil"
+        ]
+      }
+    ],
+    "method": [
+      "Cook noodles until al dente and blanch the greens in the same water; drain.",
+      "Divide between four heatproof bowls. Add a quarter of the seasonings, garlic and herbs to each.",
+      "Heat the oil until shimmering and carefully divide it over the aromatics; mix and serve."
+    ],
+    "nutrition": {
+      "kcal": 715,
+      "protein": 15,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes dry wheat noodles and includes the full measured oil. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Woks of Life",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://thewoksoflife.com/hot-oil-noodles-you-po-mian/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled from one serving; use four heatproof bowls to distribute the hot oil safely."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "creamy-mushroom-and-spinach-gnocchi",
+    "title": "Creamy mushroom and spinach gnocchi",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 30,
+    "timing": "Prep: 10 min, Cook: 20 min, Total: 30 min",
+    "tags": [
+      "Italian",
+      "one-pan",
+      "pasta"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "1 tbsp olive oil",
+          "½ medium onion, chopped",
+          "340 g chestnut mushrooms, sliced",
+          "2–3 garlic cloves",
+          "¼ tsp Italian herb seasoning",
+          "1 heaped tsp Dijon mustard",
+          "80 ml dry white wine",
+          "240 ml double cream",
+          "450 g uncooked potato gnocchi",
+          "60 g baby spinach (packed, approx.)",
+          "45 g freshly grated Parmesan (approx.)",
+          "salt and pepper",
+          "chopped parsley"
+        ]
+      }
+    ],
+    "method": [
+      "Fry onion in oil for 5 minutes, add mushrooms, garlic and herbs and cook another 5.",
+      "Stir in mustard and wine and let reduce briefly.",
+      "Add cream and gnocchi, cover once simmering and cook gently for 3 minutes.",
+      "Stir in spinach and cover for 3 more minutes. Finish with Parmesan, seasoning and parsley; cook longer if gnocchi is still firm."
+    ],
+    "nutrition": {
+      "kcal": 517,
+      "protein": 13,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Salt & Lavender",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.saltandlavender.com/creamy-mushroom-spinach-gnocchi/"
+        }
+      ]
+    },
+    "notes": [
+      "US cup and ounce conversions are approximate; use shelf-stable gnocchi."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "creamy-red-pepper-blender-pasta",
+    "title": "Creamy red pepper blender pasta",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 20,
+    "timing": "Prep: 5 min, Cook: 15 min, Total: 20 min",
+    "tags": [
+      "pasta",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "300 g dried pasta",
+          "Olive oil, for cooking",
+          "2 large banana shallots, chopped",
+          "4 garlic cloves, chopped",
+          "2 cupped handfuls cashews",
+          "2 tsp smoked paprika",
+          "2 tbsp sun-dried tomato paste",
+          "2 tbsp tomato purée",
+          "6 whole roasted red peppers from a jar, diced",
+          "2 heaped tsp white miso paste",
+          "4 tbsp water",
+          "2 heaped tbsp light crème fraîche",
+          "30 g grated Parmesan, plus extra to serve (vegetarian hard cheese if needed)",
+          "2 handfuls basil",
+          "Salt and black pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Cook pasta in salted boiling water until al dente. Reserve a mug of the cooking water before draining.",
+      "Soften shallots and garlic in oil and a pinch of salt for 2–3 minutes. Add cashews and toast for 2 minutes.",
+      "Stir in paprika, both tomato pastes, roasted peppers, miso and water. Cook 2–3 minutes then remove from heat.",
+      "Blend the sauce with crème fraîche and Parmesan until smooth; season.",
+      "Warm sauce over low heat, stir in torn basil and pasta and loosen with reserved cooking water.",
+      "Serve with remaining basil and extra cheese."
+    ],
+    "nutrition": {
+      "kcal": 564,
+      "protein": 18,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "crispy-baked-chicken-wings",
+    "title": "Crispy baked chicken wings",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 50,
+    "timing": "Prep: 5 min, Cook: 45 min, Total: 50 min",
+    "tags": [
+      "wings",
+      "oven",
+      "snack"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "Cooking oil spray",
+          "45 g unsalted butter",
+          "40 g plain flour",
+          "2 tbsp sweet paprika",
+          "1 tsp garlic powder",
+          "2 tsp kosher salt (or less fine salt)",
+          "1 tsp black pepper",
+          "680 g chicken wingettes (10–12, thawed)"
+        ]
+      }
+    ],
+    "method": [
+      "Preheat oven to 220°C (200°C fan). Line tray with foil, spray generously, and dot with butter.",
+      "Mix flour, paprika, garlic powder, salt and pepper. Pat wings very dry and coat all over.",
+      "Spread wings in one layer and bake for 30 minutes. Turn and bake around 15 minutes more until crisp and fully cooked; check smaller wings earlier."
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": 18,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes around 400 g edible meat from bone-in wings and includes measured butter and flour. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Cookie Rookie",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.thecookierookie.com/simple-spiced-baked-chicken-wings/"
+        }
+      ]
+    },
+    "notes": [
+      "Original serves four as a snack, not four main courses."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "crispy-chilli-beef",
+    "title": "Crispy chilli beef",
+    "category": "beef",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "Cook: 45 min",
+    "tags": [
+      "Chinese-inspired",
+      "takeaway"
+    ],
+    "ingredients": [
+      {
+        "name": "Sauce",
+        "items": [
+          "1 tbsp plus 1 tsp dark soy sauce",
+          "4 tbsp sweet chilli sauce",
+          "2 tbsp plus 2 tsp ketchup",
+          "4 tbsp honey",
+          "1 tbsp plus 1 tsp tomato purée",
+          "4 tbsp rice vinegar"
+        ]
+      },
+      {
+        "name": "Marinade",
+        "items": [
+          "1 large egg plus roughly one third of a beaten egg (or use 1 large egg)",
+          "1 tbsp plus 1 tsp soy sauce",
+          "1⅓ tsp Chinese five spice",
+          "salt and pepper"
+        ]
+      },
+      {
+        "name": "Beef and vegetables",
+        "items": [
+          "335 g frying steak",
+          "135 g cornflour, seasoned",
+          "2 tbsp plus 2 tsp groundnut oil for beef",
+          "1½ tsp oil for vegetables",
+          "4 garlic cloves",
+          "1 generous thumb ginger",
+          "2–3 red chillies",
+          "1 onion",
+          "1 pepper"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "300 g dry basmati rice",
+          "sesame seeds and coriander"
+        ]
+      }
+    ],
+    "method": [
+      "Slice steak thinly and massage in marinade. Coat batches in cornflour.",
+      "Shallow-fry in very hot oil for 5–10 minutes until crisp; drain on kitchen paper.",
+      "Stir-fry onion and pepper in remaining oil for 3–4 minutes, then add garlic, ginger and chilli for 2 minutes.",
+      "Mix in the sauce ingredients and a little water; simmer briefly, then toss beef through. Serve over rice with sesame and coriander."
+    ],
+    "nutrition": {
+      "kcal": 710,
+      "protein": 26,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch including the approved rice quantity; assumes around 80 g of the flour adheres and most measured sauce/oil is consumed. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Good Bite",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.thegoodbite.co.uk/recipes/crispy-chilli-beef/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x4/3. Adapted: 1 onion, 1 pepper and 300 g dry rice for four, where the source quantities were ambiguous or missing. Egg quantity rounded for practicality."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "crispy-gnocchi-puttanesca",
+    "title": "Crispy gnocchi puttanesca",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "Italian",
+      "vegan",
+      "gnocchi"
+    ],
+    "ingredients": [
+      {
+        "name": "Sauce",
+        "items": [
+          "4 garlic cloves",
+          "2 tbsp olive oil",
+          "4 tbsp capers",
+          "150 g pitted black olives",
+          "2 tsp chilli flakes",
+          "2 x 400 g tins chopped tomatoes",
+          "2 tbsp maple syrup or sugar",
+          "20 g basil",
+          "salt and pepper"
+        ]
+      },
+      {
+        "name": "Gnocchi",
+        "items": [
+          "500 g gnocchi",
+          "2 tbsp olive oil",
+          "2 tbsp vegan butter",
+          "3 garlic cloves",
+          "2 tbsp nutritional yeast",
+          "5 g basil",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Fry garlic in the sauce oil for 30 seconds, add capers, olives and chilli for another minute, then stir in tomatoes. Simmer the sauce on the hob for 10–15 minutes while preparing the gnocchi, stirring occasionally until slightly thickened.",
+      "Boil gnocchi 2–3 minutes and drain. Melt vegan butter with oil; fry chopped garlic until golden, remove garlic, and fry gnocchi until crisp.",
+      "Drain excess oil and toss gnocchi with nutritional yeast, basil and seasoning. Stir maple syrup and basil into sauce, taste and serve the gnocchi atop it."
+    ],
+    "nutrition": {
+      "kcal": 510,
+      "protein": 9,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes measured oil and vegan butter; varies with gnocchi and olives. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "BOSH!",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bosh.tv/recipes/crispy-gnocchi-puttanesca"
+        }
+      ]
+    },
+    "notes": [
+      "BOSH search result verifies the four-serving ingredient card. Adapted: simmering the sauce on the hob instead of roasting because the source oven temperature was unavailable."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "crispy-rice-bowls-with-coconut-chicken",
+    "title": "Crispy rice bowls with coconut chicken",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 40,
+    "timing": "Prep: 20 min, Cook: 20 min, Total: 40 min",
+    "tags": [
+      "Asian-inspired",
+      "bowls",
+      "crispy-rice"
+    ],
+    "ingredients": [
+      {
+        "name": "Rice",
+        "items": [
+          "950–1000 g cooked chilled rice (approx. 6 US cups)",
+          "4 tbsp soy sauce",
+          "4 tbsp toasted sesame oil",
+          "4 tbsp rice wine vinegar",
+          "2 tbsp honey",
+          "2–4 tbsp crispy chilli oil"
+        ]
+      },
+      {
+        "name": "Chicken",
+        "items": [
+          "12 coconut-coated chicken tenders",
+          "4–6 tbsp sweet chilli sauce"
+        ]
+      },
+      {
+        "name": "Slaw",
+        "items": [
+          "1 small red cabbage, finely sliced",
+          "12–16 g fresh coriander (approx.)",
+          "100–120 g carrot matchsticks (approx.)",
+          "4 tsp sesame seeds"
+        ]
+      },
+      {
+        "name": "Slaw dressing",
+        "items": [
+          "3 tbsp olive oil",
+          "4 tsp toasted sesame oil",
+          "4 tbsp rice wine vinegar",
+          "6 tbsp granulated sugar or honey",
+          "1 tbsp soy sauce",
+          "2 garlic cloves, grated",
+          "salt"
+        ]
+      },
+      {
+        "name": "Bang Bang sauce",
+        "items": [
+          "240 ml mayonnaise",
+          "4 tbsp sweet chilli sauce",
+          "2 tbsp sambal oelek",
+          "2 tbsp sriracha"
+        ]
+      },
+      {
+        "name": "Toppings",
+        "items": [
+          "cucumber, avocado and pickled red onion to taste"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 200°C (180°C fan approximation). Mix cooked rice with its seasonings and spread thinly over two large trays if needed. Bake 15–20 minutes, turning halfway for crisp edges.",
+      "Cook chicken per packet or homemade method until cooked through and crisp. Coat with sweet chilli sauce, cool briefly and dice.",
+      "Combine cabbage, coriander, carrot and sesame. Whisk the dressing and toss through the slaw.",
+      "Mix mayonnaise, sweet chilli, sambal and sriracha. Divide rice into four bowls; top with slaw, chicken, cucumber, avocado and pickled onion; drizzle sauce."
+    ],
+    "nutrition": {
+      "kcal": 1660,
+      "protein": 32,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the full batch; assumes 600 g total coconut-coated chicken tenders and all measured oils, mayonnaise and sauces are consumed; excludes optional toppings. Leftover sauce can reduce calories substantially. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Bad Batch Baking",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://badbatchbaking.com/crispy-rice-bowls-with-coconut-chicken/"
+        },
+        {
+          "label": "@badbatchbaking",
+          "url": "https://www.instagram.com/badbatchbaking/"
+        }
+      ]
+    },
+    "notes": [
+      "Doubled from two bowls; cooked-rice weights and vegetable volume conversions approximate. Use fresh chilled rice that has been cooled promptly and stored safely."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "fragrant-chicken-laksa",
+    "title": "Fragrant chicken laksa",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 40,
+    "timing": "Total: 40 min",
+    "tags": [
+      "Thai-inspired",
+      "noodles",
+      "soup"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "400 ml coconut milk",
+          "2 portions chicken stock powder (use enough for 800 ml stock)",
+          "70 g Thai red curry paste",
+          "420 g diced chicken thigh",
+          "2 garlic cloves",
+          "1 red chilli",
+          "2 spring onions",
+          "4 egg noodle nests",
+          "1 lime",
+          "2 sachets peanut butter (approx. 2 tbsp, adjust to taste)",
+          "2 green peppers",
+          "1 small bunch coriander",
+          "800 ml water",
+          "oil",
+          "pinch sugar",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Dice peppers, slice spring onions and chilli, grate garlic and zest the lime.",
+      "Fry peppers, garlic, chilli and half the spring onions for 2 minutes, then stir in curry paste for 1 minute. Add coconut milk, stock powder and hot water.",
+      "Independently stir in peanut butter and a little sugar; simmer 10 minutes.",
+      "Stir-fry chicken with lime zest and seasoning for 8–10 minutes until cooked through.",
+      "Add noodles to the laksa and cook around 4 minutes, thinning with water if needed. Return chicken, heat through and adjust with lime juice and seasoning.",
+      "Serve with coriander and reserved spring onions."
+    ],
+    "nutrition": {
+      "kcal": 722,
+      "protein": 37,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "HelloFresh",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.hellofresh.co.uk/recipes/fragrant-chicken-laksa-wk44-59b01c7830a03b7fb7310a82"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2; meal-kit sachet size for peanut butter is unspecified, so the amount is an estimate. Check stock and noodles on packaging."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "french-onion-soup",
+    "title": "French onion soup",
+    "category": "soups",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 125,
+    "timing": "Prep: 30 min, Cook: 95 min, Total: 125 min",
+    "tags": [
+      "French",
+      "soup",
+      "comfort-food"
+    ],
+    "ingredients": [
+      {
+        "name": "Soup",
+        "items": [
+          "90 g unsalted butter",
+          "1 tbsp oil",
+          "1.2 kg onions, thinly sliced",
+          "½ tsp salt",
+          "1 tsp pepper",
+          "3 garlic cloves, minced",
+          "180 ml white wine",
+          "2 tbsp plain flour",
+          "1.5 litres beef stock",
+          "1 tbsp Worcestershire sauce"
+        ]
+      },
+      {
+        "name": "Topping",
+        "items": [
+          "1 small baguette (8 slices, 2 cm thick)",
+          "100 g grated Gruyère",
+          "fresh thyme"
+        ]
+      }
+    ],
+    "method": [
+      "Melt oil and butter in heavy pan. Add onions and seasoning; caramelise over medium-low heat for 45–50 minutes, stirring much more often towards the end.",
+      "Fry garlic for a minute, add wine and scrape up browned bits. Reduce 5–8 minutes until nearly dry.",
+      "Stir through flour for 1 minute, add stock and Worcestershire sauce. Simmer covered for 30 minutes and adjust seasoning.",
+      "Ladle into grill-safe bowls, add two baguette slices and cheese per bowl, then grill 2–4 minutes until bubbling. Garnish with thyme."
+    ],
+    "nutrition": {
+      "kcal": 615,
+      "protein": 15,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes Gruyère and approximately 200 g total baguette, measured butter and oil. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Kitchen Sanctuary",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.kitchensanctuary.com/french-onion-soup/"
+        }
+      ]
+    },
+    "notes": [
+      "Retained four portions."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "fresh-tomato-salsa",
+    "title": "Fresh tomato salsa",
+    "category": "sauces",
+    "yield": "about 750–950 ml",
+    "servings": null,
+    "totalMinutes": 15,
+    "timing": "Prep: 15 min, Cook: 0 min, Total: 15 min",
+    "tags": [
+      "Mexican",
+      "dip",
+      "no-cook"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "450–680 g fresh tomatoes",
+          "½ medium red onion",
+          "2 serrano chillies or 1 jalapeño, deseeded",
+          "juice of 1 lime",
+          "15 g chopped coriander (approx.)",
+          "sea salt and black pepper",
+          "pinch dried oregano",
+          "pinch ground cumin"
+        ]
+      }
+    ],
+    "method": [
+      "Dice tomatoes, onion and chilli, then mix with coriander, lime and seasonings. Alternatively pulse briefly in a food processor, keeping it chunky.",
+      "Taste and adjust salt, chilli and tomato balance. Rest a little for the flavours to mingle if desired."
+    ],
+    "nutrition": {
+      "kcal": 5,
+      "protein": 0,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. A 30 ml dip serving from the practical batch yield; protein is less than 1 g. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Simply Recipes",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.simplyrecipes.com/recipes/fresh_tomato_salsa/"
+        }
+      ]
+    },
+    "notes": [
+      "Original practical dip batch retained; volume depends on tomato size."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "garlic-and-rosemary-chicken-with-gnocchi",
+    "title": "Garlic and rosemary chicken with gnocchi",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 25,
+    "timing": "Total: 25 min",
+    "tags": [
+      "Italian",
+      "gnocchi",
+      "midweek"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "4 garlic cloves, crushed",
+          "sea salt",
+          "4 rosemary sprigs, leaves stripped",
+          "zest of 1 lemon",
+          "4 small chicken breasts",
+          "4 tbsp olive oil",
+          "570 g cherry tomatoes",
+          "extra virgin olive oil, generous splash",
+          "60 g unsalted butter",
+          "570 g fresh gnocchi",
+          "basil leaves",
+          "grated pecorino"
+        ]
+      }
+    ],
+    "method": [
+      "Crush half the garlic with salt, rosemary and lemon zest to make a paste and rub over chicken.",
+      "Brown chicken in olive oil over high heat about 2 minutes each side.",
+      "Move chicken aside in the pan; fry rest of garlic and tomatoes with extra virgin oil and butter. Reduce heat and cook around 10 minutes until chicken is fully cooked and tomatoes softened.",
+      "Boil gnocchi until floating (1–2 minutes) and transfer to chicken pan; toss with juices and serve with basil and pecorino."
+    ],
+    "nutrition": {
+      "kcal": 675,
+      "protein": 36,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about 480 g total chicken breast, 30 g Pecorino and a tablespoon of additional cooking oil. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Donal Skehan",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://donalskehan.com/recipes/garlic-rosemary-chicken/"
+        }
+      ]
+    },
+    "notes": [
+      "Doubled from two, using a large pan or cooking chicken in batches."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "gochujang-chicken-noodle-traybake",
+    "title": "Gochujang chicken noodle traybake",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 62,
+    "timing": "Total: 62 min",
+    "tags": [
+      "Korean-inspired",
+      "traybake",
+      "noodles"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "80 g ginger",
+          "4 garlic cloves",
+          "1 sweetheart cabbage",
+          "4 large bone-in skin-on chicken thighs",
+          "2 heaped tbsp gochujang",
+          "1 tbsp olive oil",
+          "2 tbsp red wine vinegar",
+          "black pepper",
+          "200 g vermicelli rice noodles (4 nests)",
+          "1 bunch spring onions",
+          "2 tbsp sesame seeds",
+          "200 ml cold water"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 200°C (180°C fan approximation). Slice garlic and ginger, quarter cabbage lengthways, and put them with chicken in a 25 x 30 cm tray. Coat with paste, oil, vinegar and pepper; lay chicken skin up.",
+      "Roast 30 minutes. Soak noodles in boiling water for 1 minute.",
+      "Transfer noodles to tray and coat with pan juices, tucking them around the chicken. Trim spring onions, reserve chopped green tops and place the rest in the tray.",
+      "Add cold water, scatter sesame seeds and roast another 20 minutes, until chicken is fully cooked, cabbage tender and noodles hydrated. Garnish with reserved spring onion tops."
+    ],
+    "nutrition": {
+      "kcal": 549,
+      "protein": 30.1,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Jamie Oliver",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.jamieoliver.com/recipes/chicken/gochujang-chicken-noodle-traybake"
+        }
+      ]
+    },
+    "notes": [
+      "Retained four portions and tray size."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "gochujang-chicken-thighs",
+    "title": "Gochujang chicken thighs",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 50,
+    "timing": "Prep: 30 min, Cook: 10 min, Total: 50 min",
+    "tags": [
+      "Korean-inspired",
+      "grill",
+      "spicy"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "3–4 tbsp gochujang",
+          "1 tsp gochugaru",
+          "2½ tbsp brown sugar",
+          "2 tbsp reduced-salt soy sauce",
+          "1 tbsp sesame oil",
+          "1 tsp garlic powder",
+          "1 tsp onion powder",
+          "1 tsp paprika",
+          "¼ tsp salt",
+          "¼ tsp pepper",
+          "8–10 boneless skinless chicken thighs"
+        ]
+      }
+    ],
+    "method": [
+      "Mix all seasoning ingredients and coat thighs; marinate 30 minutes.",
+      "Heat grill to 200°C or lightly oil a griddle/frying pan over medium-high heat.",
+      "Cook 4–5 minutes per side until cooked through, adjusting for size and checking temperature.",
+      "Rest covered for 5–10 minutes before slicing."
+    ],
+    "nutrition": {
+      "kcal": 352,
+      "protein": 45,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Carmy",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://carmyy.com/gochujang-chicken-thighs/"
+        }
+      ]
+    },
+    "notes": [
+      "Retained four portions."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "homemade-chicken-ramen",
+    "title": "Homemade chicken ramen",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 60,
+    "timing": "Prep: 15 min, Cook: 45 min, Total: 60 min",
+    "tags": [
+      "Japanese-inspired",
+      "noodles",
+      "soup"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "4 skin-on boneless chicken breasts",
+          "salt and pepper",
+          "30 g unsalted butter",
+          "4 tsp sesame or vegetable oil",
+          "4 tsp grated ginger",
+          "2 tbsp minced garlic",
+          "6 tbsp low-salt soy sauce",
+          "4 tbsp mirin",
+          "1.9 litres rich chicken stock",
+          "55 g dried shiitake mushrooms (or approx. 100 g fresh)",
+          "sea salt to taste",
+          "4 large eggs",
+          "1 bunch spring onions, sliced",
+          "340 g dried ramen noodles",
+          "optional sliced chilli"
+        ]
+      }
+    ],
+    "method": [
+      "Set oven to 190°C (170°C fan). Season chicken and brown in butter, skin-side down for 5–7 minutes then 4–5 minutes other side. Roast for 15–20 minutes until cooked through.",
+      "Fry garlic and ginger in oil, then add soy and mirin for a minute. Pour in stock, bring to boil and simmer 5 minutes before adding mushrooms; simmer 10 minutes more.",
+      "Boil eggs for 7–8 minutes, chill in iced water, peel and halve.",
+      "Cook noodles for 2–3 minutes or per packet. Divide among bowls with sliced chicken and broth; finish with spring onions, chilli and eggs."
+    ],
+    "nutrition": {
+      "kcal": 825,
+      "protein": 51,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes 600 g total chicken breast and includes dry noodles, eggs, oils and broth. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Fork Knife Swoon",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.forkknifeswoon.com/simple-homemade-chicken-ramen/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2; use a sufficiently large pan and roast in batches if needed."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "korean-vegetable-pancakes-yachaejeon",
+    "title": "Korean vegetable pancakes yachaejeon",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "Cook: 24 min",
+    "tags": [
+      "Korean",
+      "vegan",
+      "pancakes"
+    ],
+    "ingredients": [
+      {
+        "name": "Vegetables",
+        "items": [
+          "8 spring onions, cut 2.5 cm",
+          "60 g leek (optional, approx.)",
+          "170 g courgette matchsticks",
+          "2 green chillies (optional)",
+          "170 g onion, sliced",
+          "90 g sweet potato (approx.), thin matchsticks",
+          "2 mushrooms, sliced"
+        ]
+      },
+      {
+        "name": "Batter",
+        "items": [
+          "180 g plain flour (approx.)",
+          "1 tsp kosher salt (less fine salt)",
+          "360 ml water",
+          "vegetable oil for frying"
+        ]
+      },
+      {
+        "name": "Dipping sauce",
+        "items": [
+          "2 tbsp soy sauce",
+          "4 tsp white vinegar",
+          "2 tsp gochugaru (optional)",
+          "2 tsp toasted sesame seeds"
+        ]
+      }
+    ],
+    "method": [
+      "Mix dipping sauce and set aside.",
+      "Combine vegetables except mushrooms with flour, salt and water to form a batter.",
+      "Heat 2 tbsp oil in a 30 cm non-stick pan; spread half batter thinly and press half the mushroom slices on top.",
+      "Fry over medium heat 4–5 minutes until crisp underneath. Flip, add another 1–2 tbsp oil at the edges and fry 3–4 minutes, then turn once more for 2 minutes.",
+      "Repeat for a second pancake. Serve hot with the dip."
+    ],
+    "nutrition": {
+      "kcal": 310,
+      "protein": 7,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about three tablespoons of frying oil is used/consumed; includes dipping sauce. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Maangchi",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.maangchi.com/recipe/yachaejeon"
+        }
+      ]
+    },
+    "notes": [
+      "Doubled from two; make two pancakes rather than doubling thickness, so cooking time is per pancake."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "lemon-chicken-soup",
+    "title": "Lemon chicken soup",
+    "category": "soups",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 25,
+    "timing": "Prep: 10 min, Cook: 15 min, Total: 25 min",
+    "tags": [
+      "Greek-inspired",
+      "soup",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "Olive oil, for cooking and serving",
+          "1 large onion, finely chopped",
+          "2 carrots, diced",
+          "2 celery sticks, diced",
+          "2 garlic cloves, minced (or garlic paste)",
+          "1 tsp grated fresh ginger (or ginger paste)",
+          "1 rosemary sprig",
+          "2 chicken stock cubes, dissolved in 2 litres water",
+          "2 medium egg noodle nests (about 100 g total), broken in half",
+          "2 large handfuls shredded kale",
+          "320–400 g cooked chicken breast, shredded",
+          "2 egg yolks",
+          "Zest and juice of 1 lemon",
+          "Salt and black pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oil in a large pan. Soften the onion, carrot and celery with a pinch of salt for 3–4 minutes. Stir in garlic, ginger and rosemary for another minute.",
+      "Add stock and simmer gently. Cook noodles in the broth for 4–5 minutes.",
+      "Add kale and cooked chicken; simmer 2–3 minutes until the kale is tender and the chicken is piping hot.",
+      "Whisk lemon juice with egg yolks. Gradually whisk in a ladle of hot broth, then stir the tempered mixture and lemon zest back into the soup over gentle heat until it thickens. Avoid boiling.",
+      "Remove rosemary, season and serve with a drizzle of olive oil."
+    ],
+    "nutrition": {
+      "kcal": 323,
+      "protein": 31,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 116",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 4; scaled to four portions where needed.",
+      "Optional shortcut: use about 250 g frozen soffritto instead of the onion, carrots and celery."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "mary-berry-s-lasagne-al-forno",
+    "title": "Mary Berry’s lasagne al forno",
+    "category": "beef",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "Italian",
+      "bake",
+      "make-ahead"
+    ],
+    "ingredients": [
+      {
+        "name": "Ragù",
+        "items": [
+          "1 tbsp olive oil",
+          "450 g beef mince",
+          "1 onion, roughly chopped",
+          "2 celery sticks, diced (optional)",
+          "1 garlic clove",
+          "1 level tbsp plain flour",
+          "75 ml beef stock",
+          "½ tbsp redcurrant jelly (optional) or ½ tsp sugar",
+          "1½ tbsp tomato purée",
+          "½ tbsp chopped thyme",
+          "1 x 400 g tin chopped tomatoes"
+        ]
+      },
+      {
+        "name": "White sauce",
+        "items": [
+          "25 g butter",
+          "25 g plain flour",
+          "375 ml hot milk",
+          "1 tsp Dijon mustard",
+          "25 g grated Parmesan",
+          "salt and pepper"
+        ]
+      },
+      {
+        "name": "Layers",
+        "items": [
+          "5–6 lasagne sheets",
+          "40 g mature Cheddar"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 160°C (140°C fan approximation). Brown beef in oil and set aside; soften onion, celery and garlic, then return meat and stir in flour.",
+      "Add stock, jelly, purée, thyme and tomatoes; bring to boil, cover and oven-braise for 1–1½ hours.",
+      "Make white sauce by cooking butter and flour 1 minute, gradually whisking in hot milk until thick, then adding mustard, Parmesan and seasoning.",
+      "Layer a third of each sauce, pasta, another third of each sauce, pasta and final sauces in a shallow roughly 1.2 litre dish. Top with Cheddar.",
+      "For the source’s six-hour rest, cool promptly and refrigerate rather than leaving it out. Bake at 200°C (180°C fan approximation) around 45 minutes until piping hot, bubbling and pasta tender."
+    ],
+    "nutrition": {
+      "kcal": 600,
+      "protein": 33,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes typical beef mince and about 120 g dry lasagne sheets. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "BBC Food / Mary Berry",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbc.co.uk/food/recipes/mary_berrys_lasagne_al_16923"
+        }
+      ]
+    },
+    "notes": [
+      "Halved from source 6–8 as four moderate portions, retaining lower dish depth and original cooking time as a starting point; check doneness."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "minted-cucumber-salad",
+    "title": "Minted cucumber salad",
+    "category": "salads",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 70,
+    "timing": "Prep: 20 min, Cook: 0 min, Total: 70 min",
+    "tags": [
+      "salad",
+      "vegetarian",
+      "side"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "1⅓ large cucumbers",
+          "⅔ tsp salt",
+          "25 g red onion, chopped (approx.)",
+          "40 ml white wine vinegar",
+          "1 tbsp plus 1 tsp extra virgin olive oil",
+          "1 tbsp plus 1 tsp vegetable oil",
+          "1⅔ tsp sugar",
+          "pinch black pepper",
+          "2 tbsp plus 2 tsp fresh mint, chopped"
+        ]
+      }
+    ],
+    "method": [
+      "Halve cucumbers lengthways, scoop out the seeds and slice thinly. Salt in a colander for 30 minutes.",
+      "Soak the onion in ice water for 10 minutes; drain and dry. Blot the cucumbers.",
+      "Combine with vinegar, oils, sugar, pepper and mint. Chill for at least 20 minutes, then adjust seasoning."
+    ],
+    "nutrition": {
+      "kcal": 108,
+      "protein": 1,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Once Upon a Chef",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.onceuponachef.com/recipes/minted-cucumber-salad.html"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled by two thirds from six; original bookmark redirects to updated cucumber salad. Includes 50 minutes draining and resting beyond prep."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "nearly-restaurant-style-chicken-saag",
+    "title": "Nearly restaurant-style chicken saag",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 40,
+    "timing": "Prep: 20 min, Cook: 20 min, Total: 40 min",
+    "tags": [
+      "Indian",
+      "curry"
+    ],
+    "ingredients": [
+      {
+        "name": "Onion paste",
+        "items": [
+          "320 g roughly chopped onions (approx.)",
+          "2 tbsp vegetable oil",
+          "240 ml water"
+        ]
+      },
+      {
+        "name": "Curry",
+        "items": [
+          "6 boneless skinless chicken thighs, each cut into 3",
+          "1 tsp ground cumin",
+          "2 tsp ground coriander",
+          "½ tsp turmeric",
+          "1–2 tsp Kashmiri chilli powder",
+          "1½ tsp kasoor methi",
+          "1½ tsp garam masala",
+          "1 tsp kosher salt (less fine salt)",
+          "2 tbsp ginger-garlic paste",
+          "1 tbsp tomato purée, thinned to sauce consistency",
+          "115 g frozen spinach, thawed and drained",
+          "4 tbsp vegetable oil"
+        ]
+      }
+    ],
+    "method": [
+      "Soften the loosely covered onions in the microwave at 70% power (around 10 minutes in an 1100 W microwave). Blend with the paste oil and 180 ml warm water.",
+      "Combine dry spices and salt. Heat 3 tbsp of the curry oil over medium heat; fry ginger-garlic paste until the spluttering subsides.",
+      "Lower the heat and stir in the dry spice mixture for 30–40 seconds without burning. Add diluted tomato purée and cook 1 minute.",
+      "Raise heat, add onion paste and fry for 3–4 minutes, stirring regularly.",
+      "Add chicken, cover and simmer gently for 12–15 minutes until cooked through (the source uses 77°C internal temperature). Stir in spinach; loosen with water or stock if needed and simmer briefly."
+    ],
+    "nutrition": {
+      "kcal": 435,
+      "protein": 35,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Glebe Kitchen",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://glebekitchen.com/nearly-restaurant-style-chicken-saag-curry/"
+        }
+      ]
+    },
+    "notes": [
+      "Onion volume converted approximately; source leaves some water/oil available to adjust consistency."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "pea-and-spinach-pasta",
+    "title": "Pea and spinach pasta",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "pasta",
+      "midweek"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "400 g pasta",
+          "2 tbsp olive oil",
+          "4 spring onions",
+          "3 garlic cloves, crushed",
+          "300 g frozen peas (approx.)",
+          "100 g spinach",
+          "25 g basil leaves (approx.)",
+          "20 g mint leaves (approx.)",
+          "1 lemon, zest",
+          "80 g shaved Parmesan (approx.)",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Boil pasta, reserving 240 ml of its cooking water.",
+      "Fry chopped spring onions and garlic for 3 minutes. Add peas, then spinach, herbs and lemon zest until wilted.",
+      "Blend the vegetables with reserved water until mostly smooth.",
+      "Toss with drained pasta and half the Parmesan; season and finish with the remaining cheese."
+    ],
+    "nutrition": {
+      "kcal": 570,
+      "protein": 24,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes pasta dry weight, peas, olive oil and Parmesan. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Viva / NZ Herald",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.viva.co.nz/article/food-drink/pea-spinach-pasta-recipe/"
+        }
+      ]
+    },
+    "notes": [
+      "Cup weights are approximate, especially loosely packed herbs."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "peri-peri-rice-bake",
+    "title": "Peri peri rice bake",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "Cook: 30 min",
+    "tags": [
+      "peri-peri",
+      "rice",
+      "one-pan"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "500 g boneless skinless chicken thighs",
+          "½ tbsp extra virgin olive oil (plus pan oil if required)",
+          "2 tbsp peri peri rub (1 for chicken and 1 for rice, per method)",
+          "1–2 tbsp peri peri sauce plus extra to brush",
+          "1 onion, chopped",
+          "2 peppers, chopped",
+          "250 g dry basmati rice",
+          "1 tsp smoked paprika",
+          "1 tbsp dried parsley",
+          "500 ml boiling chicken stock",
+          "fresh parsley"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 180°C (160°C fan approximation). Coat thighs with oil, half the rub and sauce.",
+      "Fry thighs in ovenproof pan 3–4 minutes per side and brush with sauce; set aside.",
+      "Soften onion and peppers about 5 minutes. Rinse and drain rice, add to pan with remaining rub, paprika and dried parsley, then toast for 1–2 minutes.",
+      "Add boiling stock, bring to a simmer and lay chicken on top. Cover tightly and bake 15–20 minutes until rice is tender and chicken fully cooked; garnish."
+    ],
+    "nutrition": {
+      "kcal": 490,
+      "protein": 28,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes chicken thigh, dry rice, measured oil and sauce; excludes any optional extra oil. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Good Bite",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.thegoodbite.co.uk/recipes/peri-peri-rice-bake/"
+        }
+      ]
+    },
+    "notes": [
+      "Source ingredient card lists 1 tbsp rub, but method calls for two. Adapted: 2 tbsp."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "quinoa-superfood-salad",
+    "title": "Quinoa superfood salad",
+    "category": "salads",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 30,
+    "timing": "Prep: 15 min, Cook: 15 min, Total: 30 min",
+    "tags": [
+      "vegan",
+      "quinoa",
+      "salad"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "170 g dry quinoa (approx.)",
+          "100 g mixed salad leaves",
+          "½ large avocado",
+          "wedge red cabbage, shredded",
+          "1 small broccoli, florets",
+          "75 g peas (approx.)",
+          "1 small cucumber",
+          "45 g mung bean sprouts (approx.)",
+          "1 courgette",
+          "1 large spring onion",
+          "10 pitted green Kalamata olives",
+          "mint and basil"
+        ]
+      },
+      {
+        "name": "Dressing",
+        "items": [
+          "3 tbsp extra virgin olive oil",
+          "3 tbsp lemon/lime juice",
+          "½ garlic clove",
+          "1 tsp chilli paste or flakes (optional)",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Rinse quinoa and simmer, covered, with about 360 ml water until absorbed; leave on the warm hob off heat for 5 minutes, then cool completely.",
+      "Blanch broccoli and peas for around 90 seconds, transfer to iced water and drain. Ribbon the courgette or griddle oiled slices.",
+      "Whisk dressing, toss with quinoa and remaining vegetables just before serving. Add herbs, olives and sprouts."
+    ],
+    "nutrition": {
+      "kcal": 342,
+      "protein": 10,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Lazy Cat Kitchen",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.lazycatkitchen.com/quinoa-superfood-salad/"
+        }
+      ]
+    },
+    "notes": [
+      "Cup weights are approximate; retain the source water ratio by volume."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "risotto-bianco-tomatoes-basil",
+    "title": "Risotto bianco with tomatoes and basil",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 40,
+    "timing": "Prep: 10 min, Cook: 30 min, Total: 40 min",
+    "tags": [
+      "Italian",
+      "risotto"
+    ],
+    "ingredients": [
+      {
+        "name": "Tomatoes",
+        "items": [
+          "6 ripe tomatoes, roughly chopped",
+          "2 garlic cloves, smashed",
+          "2 small handfuls basil leaves, torn",
+          "200 ml olive oil",
+          "Salt"
+        ]
+      },
+      {
+        "name": "Risotto",
+        "items": [
+          "80 g butter, including 40 g cold",
+          "Olive oil, for cooking",
+          "2 medium onions, finely chopped",
+          "2 celery sticks, finely chopped",
+          "About 2 litres chicken or vegetable stock",
+          "500 g carnaroli rice",
+          "300 ml white wine",
+          "60 g Parmesan (vegetarian hard cheese if needed)"
+        ]
+      }
+    ],
+    "method": [
+      "Put tomatoes, smashed garlic, basil and a generous pinch of salt in a small saucepan with the olive oil. Heat gently until bubbles appear, then set aside.",
+      "Melt 40 g butter with a glug of olive oil in a heavy pan. Add onion and celery, cover and cook gently until soft without browning.",
+      "Warm the stock separately. Raise the heat under the onion mixture, add rice and stir for a minute. Add the wine and stir briskly until it evaporates.",
+      "Add hot stock a ladle at a time, stirring and adding more when the previous addition is absorbed. Scrape the bottom to prevent sticking.",
+      "Test after 15 minutes; continue until the rice is tender but retains a little bite, roughly 20 minutes in total. Use only the stock needed.",
+      "Off the heat, beat in Parmesan and the remaining 40 g cold butter. Season, rest 2 minutes and serve topped with the tomatoes."
+    ],
+    "nutrition": {
+      "kcal": 1215,
+      "protein": 16,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; counts all 200 ml tomato oil plus a tablespoon of cooking oil, butter, rice and Parmesan. Actual calories will be lower if some tomato oil is left behind. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Bosh",
+      "detail": "The Bristol Cook Book, p. 41 (Meze Publishing, 2016)",
+      "links": [
+        {
+          "label": "Book details",
+          "url": "https://www.tgjonesonline.co.uk/product/kate-eddison/the-bristol-cook-book--a-celebration-of-the-amazing-food-and-drink-on-our-doorstep/15508533"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed.",
+      "Use vegetable stock and vegetarian hard cheese for a vegetarian meal. The sauce oil quantity is faithfully scaled from the book; use less if desired."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "roasted-red-pepper-sweet-potato-and-smoked-paprika-soup",
+    "title": "Roasted red pepper sweet potato and smoked paprika soup",
+    "category": "soups",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 40,
+    "timing": "Prep: 10 min, Cook: 30 min, Total: 40 min",
+    "tags": [
+      "soup",
+      "roast",
+      "midweek"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "2 sweet potatoes, diced skin on",
+          "2 red peppers, chopped",
+          "2 red onions, chopped",
+          "6 garlic cloves",
+          "2 tsp smoked paprika",
+          "4 tbsp olive oil",
+          "400 ml coconut milk",
+          "400 ml chicken stock",
+          "1 tbsp sriracha",
+          "2 tsp maple syrup",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Heat oven to 190°C (170°C fan). Toss vegetables and garlic with oil, paprika and seasoning on a tray. Roast 30 minutes.",
+      "Blend with coconut milk, stock, sriracha and maple syrup until smooth. Return to the pan and heat through; season and serve with bread."
+    ],
+    "nutrition": {
+      "kcal": 491,
+      "protein": 9,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Good Food / Emma Freud",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbcgoodfood.com/recipes/roasted-red-pepper-sweet-potato-smoked-paprika-soup"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "salt-and-chilli-edamame",
+    "title": "Salt and chilli edamame",
+    "category": "sides",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 10,
+    "timing": "Prep: 3 min, Cook: 7 min, Total: 10 min",
+    "tags": [
+      "Japanese",
+      "vegan",
+      "snack"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "250 g frozen edamame beans",
+          "½ tsp dried chilli flakes",
+          "2 tsp sea salt flakes",
+          "½ tsp sesame oil"
+        ]
+      }
+    ],
+    "method": [
+      "Boil the edamame for 3 minutes, then drain and return to the warm pan.",
+      "Crush the chilli with half the salt in a pestle and mortar, then stir in the remaining salt.",
+      "Toss the beans with the sesame oil and three quarters of the chilli salt; scatter the rest on top."
+    ],
+    "nutrition": {
+      "kcal": 82,
+      "protein": 7,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Feast Glorious Feast",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://feastgloriousfeast.com/salt-chilli-edamame/"
+        }
+      ]
+    },
+    "notes": [
+      "Retained original yield."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "slow-cooker-chicken-burrito-bowls",
+    "title": "Slow cooker chicken burrito bowls",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 370,
+    "timing": "Prep: 10 min, Cook: 360 min, Total: 370 min",
+    "tags": [
+      "Mexican-inspired",
+      "slow-cooker",
+      "bowls"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "items": [
+          "300 g boneless skinless chicken thighs",
+          "300 g chicken breast",
+          "⅔ onion, diced",
+          "⅓ jalapeño, deseeded",
+          "150 g tomato passata (approx. US tomato sauce)",
+          "275 g chopped tomatoes",
+          "1⅓ tsp oregano",
+          "1⅓ tsp sea salt",
+          "⅔ tsp black pepper",
+          "⅔ tsp ground cumin",
+          "⅓ tsp chilli powder",
+          "⅓ tsp garlic powder",
+          "⅓ tsp paprika",
+          "pinch cayenne"
+        ]
+      },
+      {
+        "name": "Cauliflower rice",
+        "items": [
+          "⅔ large cauliflower",
+          "2 tsp olive oil",
+          "1 tsp sea salt",
+          "⅓ tsp black pepper",
+          "⅓ tsp garlic powder"
+        ]
+      },
+      {
+        "name": "Bowls",
+        "items": [
+          "about ⅔ x 400 g tin black beans, drained",
+          "1–2 tomatoes",
+          "1–2 avocados",
+          "optional lime wedges and Greek yoghurt"
+        ]
+      }
+    ],
+    "method": [
+      "Combine the chicken, onion, chilli, passata, tomatoes and chicken spices in a slow cooker. Cover and cook 4–6 hours low or 2–3 hours high until tender and cooked through.",
+      "Shred chicken with two forks. Warm drained beans with some hot cooking juices; return meat to sauce.",
+      "Grate or pulse cauliflower into rice-sized pieces. Fry in oil for 7–10 minutes until tender, season with the cauliflower spices.",
+      "Build four bowls with cauliflower rice, chicken, beans, tomatoes and avocado; add yoghurt and lime if desired."
+    ],
+    "nutrition": {
+      "kcal": 376,
+      "protein": 30.8,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "A Sweet Pea Chef",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.asweetpeachef.com/slow-cooker-chicken-burrito-bowls/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2/3 and rounded fresh produce; use slow cooker recommended minimum fill."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "slow-cooker-chicken-curry",
+    "title": "Slow cooker chicken curry",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 245,
+    "timing": "Prep: 5 min, Cook: 240 min, Total: 245 min",
+    "tags": [
+      "Indian-inspired",
+      "slow-cooker",
+      "curry"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "3 garlic cloves, chopped",
+          "1⅓ tsp root ginger, grated",
+          "2 tbsp medium curry powder",
+          "⅓ tsp chilli flakes",
+          "⅓ tsp salt",
+          "67 g mango chutney",
+          "270 ml reduced-fat coconut milk",
+          "⅔ large onion, finely chopped",
+          "670 g boneless skinless chicken thighs",
+          "⅔ tsp garam masala"
+        ]
+      }
+    ],
+    "method": [
+      "Add everything except garam masala to a suitably sized slow cooker and mix.",
+      "Cover and cook 4 hours on HIGH or at least 6 hours on LOW until chicken is cooked and tender.",
+      "Gently shred chicken with two forks, stir through garam masala and serve."
+    ],
+    "nutrition": {
+      "kcal": 325,
+      "protein": 33,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per portion of the curry itself, excluding rice and breads."
+    },
+    "source": {
+      "name": "Taming Twins",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.tamingtwins.com/slow-cooker-chicken-curry-recipe/#wprm-recipe-container-9695"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2/3. Remaining coconut milk can be reserved for another recipe. Check slow cooker minimum fill level."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "slow-cooker-jambalaya",
+    "title": "Slow cooker jambalaya",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 285,
+    "timing": "Prep: 15 min, Cook: 270 min, Total: 285 min",
+    "tags": [
+      "Cajun",
+      "slow-cooker",
+      "rice"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "65 g celery, diced",
+          "75 g onion, diced",
+          "75 g green pepper, diced",
+          "1 garlic clove",
+          "170–225 g smoked sausage, sliced",
+          "1 boneless skinless chicken thigh, cubed (optional)",
+          "½ tsp oregano",
+          "½ tsp thyme",
+          "¾ tsp smoked paprika",
+          "¼ tsp cayenne",
+          "black pepper",
+          "1 x 400 g tin chopped tomatoes",
+          "240 ml chicken stock",
+          "small handful parsley, chopped",
+          "185 g uncooked long-grain white rice",
+          "1–2 spring onions"
+        ]
+      }
+    ],
+    "method": [
+      "Put celery, onion, pepper, garlic, sausage, chicken and spices in a suitable slow cooker. Add tomatoes with juice, stock and parsley.",
+      "Cover and cook on HIGH for four hours. Confirm the liquid is boiling before stirring in raw rice and submerging it.",
+      "Cover quickly and continue on high for 20–25 minutes or until rice is tender and liquid absorbed. Stir gently and top with spring onions."
+    ],
+    "nutrition": {
+      "kcal": 350,
+      "protein": 10,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch with approximately 200 g smoked sausage; excludes optional chicken thigh (roughly another 40 kcal and 5 g protein per portion if added). Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Budget Bytes",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.budgetbytes.com/slow-cooker-jambalaya/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled by half. Use a suitably sized slow cooker, ensuring safe minimum fill per the manufacturer. If your crock is too large, make original eight-portion batch."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "slow-cooker-peanut-miso-chicken-rice",
+    "title": "Slow cooker peanut miso chicken",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "High: 3–4 hours or low: 4–5 hours.",
+    "tags": [
+      "slow cooker",
+      "meal prep",
+      "versatile chicken"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "780 g boneless skinless chicken thighs (approximately)",
+          "Splash of chicken stock or water"
+        ]
+      },
+      {
+        "name": "Peanut miso sauce",
+        "items": [
+          "69 g peanut butter",
+          "34 g white miso paste",
+          "34 g soy sauce",
+          "23 g maple syrup",
+          "17 g rice vinegar",
+          "11 g grated ginger",
+          "11 g grated garlic",
+          "Dried chilli flakes, black pepper and sesame seeds, to taste"
+        ]
+      }
+    ],
+    "method": [
+      "Mix the peanut miso sauce ingredients. Add half the sauce and a splash of stock or water to the chicken in the slow cooker; reserve the other half separately.",
+      "Cook on high for 3–4 hours or low for 4–5 hours until chicken is cooked through.",
+      "Stir the reserved sauce into the cooked chicken.",
+      "Divide the chicken into four portions. Garnish with spring onions and sesame seeds, if desired."
+    ],
+    "nutrition": {
+      "kcal": 460,
+      "protein": 42,
+      "label": "AI estimate",
+      "basis": "AI estimate (ingredient-based) for chicken and peanut miso cooking sauce only, excluding accompaniments. Based on Tesco raw chicken thighs (161 kcal and 18.3 g protein/100 g), 100% peanut butter (622 kcal and 28.4 g protein/100 g), miso paste and typical condiments; varies with brands and fat retained."
+    },
+    "source": {
+      "name": "Tom Walsh | Stealth Health Life",
+      "detail": "Slow Cooker Meal Prep, season 2 episode 3",
+      "links": [
+        {
+          "label": "Original recipe video",
+          "url": "https://www.youtube.com/watch?v=i8YjY43xN0Q"
+        },
+        {
+          "label": "Creator’s website",
+          "url": "https://stealthhealthcookbook.com/"
+        },
+        {
+          "label": "@stealth_health_life",
+          "url": "https://www.instagram.com/stealth_health_life/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 7; scaled to four portions where needed.",
+      "Scaled by 4/7 from the seven containers in the screenshot; amounts rounded. Prepared as standalone chicken, omitting rice and any separate serving sauce. The peanut miso cooking sauce is retained because it flavours the chicken itself."
+    ],
+    "servingIdeas": [
+      "Serve with rice, in wraps or on salads. Accompaniments are not included in the ingredients or nutrition."
+    ]
+  },
+  {
+    "id": "slow-cooker-soy-honey-chicken-rice",
+    "title": "Slow cooker soy and honey chicken",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "High: 4–5 hours; low: 5+ hours; plus 15–20 minutes thickening.",
+    "tags": [
+      "slow cooker",
+      "meal prep",
+      "versatile chicken"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "items": [
+          "680 g boneless skinless chicken thighs",
+          "37.5 g soy sauce",
+          "15 g dark soy sauce",
+          "40 g honey",
+          "30 g mirin",
+          "15 g ginger paste",
+          "7.5 g garlic paste"
+        ]
+      },
+      {
+        "name": "To thicken",
+        "items": [
+          "1½ tbsp cornflour",
+          "2 tbsp cold water"
+        ]
+      }
+    ],
+    "method": [
+      "Combine the chicken and its sauce ingredients in the slow cooker. Cook on high for 4–5 hours or low for at least 5 hours, until cooked through.",
+      "Mix cornflour with cold water. Stir into the cooked chicken sauce and leave uncovered for 15–20 minutes to thicken.",
+      "Portion the chicken with its thickened cooking juices."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 32,
+      "label": "AI estimate",
+      "basis": "AI estimate (ingredient-based) for chicken and cooking juices only, excluding rice and yum yum sauce. Based on Tesco raw chicken thigh fillets (161 kcal and 18.3 g protein/100 g) and typical condiments; varies with brands and fat retained."
+    },
+    "source": {
+      "name": "Tom Walsh | Stealth Health Life",
+      "detail": "Slow Cooker Meal Prep, season 2 episode 7",
+      "links": [
+        {
+          "label": "Original recipe video",
+          "url": "https://www.youtube.com/watch?v=wOuljQRecnY"
+        },
+        {
+          "label": "Creator’s website",
+          "url": "https://stealthhealthcookbook.com/"
+        },
+        {
+          "label": "@stealth_health_life",
+          "url": "https://www.instagram.com/stealth_health_life/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 8; scaled to four portions where needed.",
+      "Prepared as standalone chicken as a standalone preparation, omitting the separate yum yum sauce and rice."
+    ],
+    "servingIdeas": [
+      "Serve with rice, in wraps or on salads. These accompaniments are optional and not included in the ingredients or nutrition."
+    ]
+  },
+  {
+    "id": "spicy-chorizo-butter-beans",
+    "title": "Spicy chorizo butter beans with basil and chicken",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 20,
+    "timing": "Prep: 5 min, Cook: 15 min, Total: 20 min",
+    "tags": [
+      "one-pan",
+      "quick",
+      "beans"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "2 tsp olive oil",
+          "150 g chorizo, finely chopped",
+          "4 boneless skinless chicken breasts (about 120 g each), cut into strips",
+          "4 garlic cloves, minced",
+          "300 g cherry tomatoes, halved",
+          "1 tsp smoked paprika",
+          "Pinch of dried chilli flakes (optional)",
+          "2 x 400 g tins butter beans, drained and rinsed",
+          "2 handfuls spinach",
+          "2 small handfuls basil",
+          "Feta, to crumble over (optional)",
+          "Salt and black pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Heat the oil in a large frying pan over medium-high heat. Fry chorizo for 2–3 minutes to release its oil.",
+      "Move chorizo aside and add seasoned chicken strips. Fry until golden, about 3–4 minutes; batch if necessary. Set the chicken aside.",
+      "Add garlic, tomatoes, paprika and optional chilli flakes to the pan. Fry about 3 minutes.",
+      "Return chicken and add the beans with a splash of water to loosen the sauce. Cook until chicken is fully cooked.",
+      "Fold through spinach until wilted, then finish with basil, pepper and optional feta."
+    ],
+    "nutrition": {
+      "kcal": 466,
+      "protein": 47,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 138",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "spicy-kimchi-chicken-ramen",
+    "title": "Spicy kimchi chicken ramen",
+    "category": "chicken",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "Korean-inspired",
+      "ramen",
+      "soup"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "2 bone-in chicken thighs, skin removed",
+          "150 g kimchi",
+          "2 large garlic cloves, grated",
+          "10 g ginger, grated",
+          "1 litre chicken stock",
+          "1–2 tbsp gochujang",
+          "2 tbsp light soy sauce",
+          "1 tbsp runny honey",
+          "2 tsp toasted sesame oil",
+          "260 g dried ramen noodles (or 600 g cooked)",
+          "1 spring onion, thinly sliced"
+        ]
+      }
+    ],
+    "method": [
+      "Combine chicken, kimchi, garlic, ginger, stock, gochujang, soy and honey in a saucepan. Bring to simmer, cover and gently cook 20 minutes.",
+      "Check chicken is cooked through, remove and shred, discarding bones. Stir sesame oil into the broth off the heat.",
+      "Cook and drain noodles per packet; divide into four bowls with shredded chicken. Pour over hot broth and top with spring onion."
+    ],
+    "nutrition": {
+      "kcal": 448,
+      "protein": 22.4,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "BBC Food / Zena Kamgaing",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbc.co.uk/food/recipes/spicy_kimchi_chicken_96742"
+        }
+      ]
+    },
+    "notes": [
+      "Retained source yield; noodle weights from source recipe tip."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "spicy-tomato-and-spinach-linguine",
+    "title": "Spicy tomato and spinach linguine",
+    "category": "vegetarian",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 30,
+    "timing": "Prep: 10 min, Cook: 20 min, Total: 30 min",
+    "tags": [
+      "Italian",
+      "pasta",
+      "spicy"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "3 tbsp olive oil",
+          "360 g cherry tomatoes (approx.)",
+          "5 garlic cloves, minced",
+          "65 g sun-dried tomatoes (plus 1 tbsp jar oil)",
+          "145 g spinach (approx.)",
+          "45 g grated Parmesan (plus serving)",
+          "16 basil leaves",
+          "360 g dried linguine",
+          "¾ tsp chilli flakes",
+          "salt and pepper"
+        ]
+      }
+    ],
+    "method": [
+      "Cook pasta in salted boiling water until al dente.",
+      "Blister the cherry tomatoes in hot oil for 3–4 minutes. Lower the heat and add garlic, sun-dried tomatoes, their oil and seasonings.",
+      "Simmer while the pasta cooks. Toss in spinach, Parmesan, linguine and basil, then serve."
+    ],
+    "nutrition": {
+      "kcal": 550,
+      "protein": 16,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes dry linguine, sun-dried tomatoes, oil and Parmesan. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Tipps in the Kitch",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.tippsinthekitch.com/spicy-tomato-spinach-linguine/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x1.6 from midpoint of the source 2–3 portions; cup weights and rounded quantities approximate."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "thai-glass-noodle-salad-with-chicken",
+    "title": "Thai glass noodle salad with chicken",
+    "category": "salads",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 45,
+    "timing": "Prep: 15 min, Cook: 30 min, Total: 45 min",
+    "tags": [
+      "Thai",
+      "noodles",
+      "salad"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "115 g dried glass noodles",
+          "180 g chicken breast",
+          "about 800–950 ml water for poaching and noodles",
+          "180 g pork or chicken mince",
+          "2½ tbsp dried shrimp",
+          "1 tsp oil",
+          "45 g shredded carrot",
+          "85 g thinly sliced shallots/red onion",
+          "25 g coriander and flat-leaf parsley combined (approx.)",
+          "small handful mint",
+          "3 tbsp plus 1 tsp lime juice",
+          "3 tbsp plus 1 tsp fish sauce (divided)",
+          "1½ tbsp reserved stock",
+          "¾ tsp sugar (optional)",
+          "chilli flakes and fresh Thai chillies to taste"
+        ]
+      }
+    ],
+    "method": [
+      "Poach the chicken in water until cooked through, about 10 minutes. Reserve the broth, cool the chicken and slice.",
+      "Soak glass noodles in the hot broth until soft (about 4–5 minutes, or per packet), rinse and cut shorter. Soften the dried shrimp in hot water if using.",
+      "Fry the mince until cooked, seasoning with a little of the measured fish sauce.",
+      "Combine noodles, chicken, mince, shrimp, vegetables and herbs. Dress with the lime, remaining fish sauce, stock, sugar and chillies, balancing to taste."
+    ],
+    "nutrition": {
+      "kcal": 275,
+      "protein": 22,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes glass noodles, chicken, mince, dried shrimp and dressing. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "Simply Suwanee",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.simplysuwanee.com/thai-glass-noodle-recipe-yum-woon-sen/"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x0.8. Adapted: the glass noodles and 2½ tbsp dried shrimp after the source gave inconsistent measurements and noodle terms. Adjust heat to taste."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "thai-style-weeping-steak-bowls",
+    "title": "Thai-style weeping steak bowls with pickled cucumber slaw",
+    "category": "beef",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 15,
+    "timing": "Prep: 10 min, Cook: 5 min, Total: 15 min",
+    "tags": [
+      "Thai-inspired",
+      "noodles",
+      "quick"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "200 g dried vermicelli noodles",
+          "4 x 150 g trimmed sirloin steaks",
+          "Salt and black pepper"
+        ]
+      },
+      {
+        "name": "Cucumber slaw",
+        "items": [
+          "1 cucumber, thinly sliced",
+          "1 small red onion, thinly sliced",
+          "4 tbsp rice vinegar",
+          "2 tsp sugar",
+          "Pinch of salt"
+        ]
+      },
+      {
+        "name": "Nuoc cham dressing",
+        "items": [
+          "4 tbsp fish sauce",
+          "4 tbsp lime juice",
+          "4 tbsp water",
+          "4 scant tsp honey",
+          "2 garlic cloves, finely grated",
+          "Pinch of dried chilli flakes"
+        ]
+      },
+      {
+        "name": "To serve",
+        "items": [
+          "Coriander and mint",
+          "Lime wedges",
+          "Chopped peanuts or sesame seeds (optional)"
+        ]
+      }
+    ],
+    "method": [
+      "Cover noodles with just-boiled water for 3–5 minutes, then drain and rinse in cold water.",
+      "Combine slaw ingredients and leave to pickle while preparing the rest.",
+      "Whisk together dressing ingredients until the honey dissolves; adjust to taste.",
+      "Season the steaks. Sear in a very hot heavy pan for 1½–2 minutes on each side for rare, or longer to preference. Cook in batches if needed. Rest for 5 minutes, then slice across the grain.",
+      "Divide noodles between four bowls. Add steak, slaw, herbs and dressing; finish with lime wedges and optional nuts or seeds."
+    ],
+    "nutrition": {
+      "kcal": 464,
+      "protein": 42,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate from supplied photo; excludes optional toppings."
+    },
+    "source": {
+      "name": "Emily English",
+      "detail": "So Good Express, p. 113",
+      "links": [
+        {
+          "label": "Author’s website",
+          "url": "https://www.emilyenglish.com/"
+        },
+        {
+          "label": "So Good Express (publisher)",
+          "url": "https://www.hachette.co.uk/titles/emily-english/so-good-express/9781399631167/"
+        },
+        {
+          "label": "@emthenutritionist",
+          "url": "https://www.instagram.com/emthenutritionist/"
+        }
+      ]
+    },
+    "notes": [
+      "Original yield: 2; scaled to four portions where needed.",
+      "The original cooking time does not include the five-minute rest or extra batches."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "thai-tom-yum-soup",
+    "title": "Thai tom yum soup",
+    "category": "seafood",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": 30,
+    "timing": "Prep: 12 min, Cook: 18 min, Total: 30 min",
+    "tags": [
+      "Thai",
+      "soup",
+      "prawns"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "1.4 litres chicken stock",
+          "1 lemongrass stalk, lower third finely chopped and upper bruised",
+          "1 carrot, thickly sliced",
+          "4 garlic cloves, minced",
+          "3 tbsp minced onion",
+          "2 tbsp grated galangal or ginger",
+          "3 makrut lime leaves",
+          "1½ tbsp plus 1 tsp fish sauce",
+          "½ tbsp soy sauce",
+          "1 tsp lime juice",
+          "100–200 g shiitake mushrooms (approx.)",
+          "1 small courgette, sliced",
+          "12–14 medium raw prawns or 8–10 large",
+          "150 g cherry tomatoes, halved",
+          "100–135 ml coconut milk",
+          "optional 1 tsp chilli oil, brown sugar and chilli flakes",
+          "small handful fresh coriander"
+        ]
+      }
+    ],
+    "method": [
+      "Boil stock with lemongrass for 5–6 minutes. Add carrot, garlic, onion, galangal, lime leaves, most fish sauce, soy and lime juice. Cover and simmer 5 minutes.",
+      "Add mushrooms and courgette for another 5 minutes. Add prawns and tomatoes, cook until prawns are cooked through, around 3 minutes.",
+      "Lower the heat and stir in coconut milk, chilli oil and seasoning to taste; remove the whole aromatics and serve with coriander."
+    ],
+    "nutrition": {
+      "kcal": 145,
+      "protein": 10,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about 150 g total edible prawns and full-fat coconut milk; excludes optional oil and sugar. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "The Spruce Eats",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.thespruceeats.com/tom-yum-soup-best-3217653"
+        }
+      ]
+    },
+    "notes": [
+      "Use the source batch as four generous main bowls; mushroom cup conversion approximate."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "vegetable-noodle-soup-bowl",
+    "title": "Vegetable noodle soup bowl",
+    "category": "soups",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": null,
+    "tags": [
+      "Asian-inspired",
+      "soup",
+      "noodles"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "1.2 litres vegetable stock",
+          "3–4 cm root ginger, grated",
+          "⅔ red chilli, deseeded and chopped",
+          "4 spring onions, sliced",
+          "1 tsp Chinese five spice",
+          "2 tsp light muscovado sugar",
+          "2 tsp sweet chilli sauce",
+          "2 tsp soy sauce",
+          "100 g shiitake mushrooms, sliced",
+          "35 g fine egg noodles",
+          "⅔ pak choi, sliced",
+          "juice of about ⅓ small lime",
+          "salt and pepper",
+          "chopped coriander"
+        ]
+      }
+    ],
+    "method": [
+      "Bring stock to a boil; add ginger, chilli, spring onions, five spice, sugar and sauces. Simmer 5 minutes.",
+      "Add mushrooms and noodles and simmer 3–4 minutes. Add pak choi and lime, season, and cook another 2 minutes.",
+      "Ladle into bowls and garnish with coriander."
+    ],
+    "nutrition": {
+      "kcal": 80,
+      "protein": 3,
+      "label": "AI estimate",
+      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the saved light soup batch; includes 35 g total dry egg noodles and stock. No additional toppings. Approximate; varies with brands and preparation."
+    },
+    "source": {
+      "name": "BBC Food / Mary Berry",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbc.co.uk/food/recipes/vegetable_noodle_soup_97669"
+        }
+      ]
+    },
+    "notes": [
+      "Scaled x2/3; this is a light starter/lunch, not a substantial noodle main."
+    ],
+    "servingIdeas": []
+  },
+  {
+    "id": "warm-new-potato-salad",
+    "title": "Warm new potato salad",
+    "category": "salads",
+    "yield": "4 portions",
+    "servings": 4,
+    "totalMinutes": null,
+    "timing": "Cook: 15 min",
+    "tags": [
+      "British",
+      "vegetarian",
+      "barbecue"
+    ],
+    "ingredients": [
+      {
+        "name": "",
+        "items": [
+          "500 g baby new potatoes",
+          "1 tbsp Dijon mustard",
+          "½ unwaxed lemon, zest and juice",
+          "5 tbsp extra virgin olive oil",
+          "3 tbsp flat-leaf parsley, chopped",
+          "2 spring onions, thinly sliced"
+        ]
+      }
+    ],
+    "method": [
+      "Simmer potatoes in salted water for 12–15 minutes until tender.",
+      "Whisk the mustard and lemon together; gradually incorporate the oil. Season.",
+      "Drain and dress while warm, rest 15 minutes, then mix in the parsley and spring onions."
+    ],
+    "nutrition": {
+      "kcal": 219,
+      "protein": 3,
+      "label": "Publisher estimate",
+      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+    },
+    "source": {
+      "name": "Good Food",
+      "detail": "Recipe source",
+      "links": [
+        {
+          "label": "Original recipe",
+          "url": "https://www.bbcgoodfood.com/recipes/warm-potato-salad"
+        }
+      ]
+    },
+    "notes": [
+      "The source timing header differs from the method; follow the method."
+    ],
+    "servingIdeas": []
+  }
+]
