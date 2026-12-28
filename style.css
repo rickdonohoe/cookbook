@@ -5,3 +5,8 @@
 @media print{body{background:#fff;color:#000}.site-header,.site-footer,.detail-controls,.back,.reset-checks,.toast{display:none!important}.detail{padding:0;max-width:none}.detail h1{font-size:28pt}.recipe-layout{grid-template-columns:1fr 1.4fr;gap:20px}.ingredients{padding:10px;border:none}.fact,.steps li,.ingredient-item{break-inside:avoid}.steps li{font-size:12pt}.source-block a{color:#000;text-decoration:underline}.facts{margin:10px 0}.nutrition-note{font-size:10pt}.card{break-inside:avoid}}
 
 @media(max-width:370px){.brand{font-size:18px;gap:6px}.brand-mark{width:28px;height:28px;font-size:18px}.header-inner{gap:7px;padding:12px 11px}.site-header nav{gap:8px;font-size:13px}.nav-count{font-size:11px}}
+
+/* Owner-curated ratings only; no public favourite controls. */
+.owner-mark{font-size:13px;font-weight:650;color:var(--accent);line-height:1.4}
+.card .card-header{min-height:22px}
+.detail-controls .owner-mark{display:inline-flex;align-items:center;padding:9px 0;margin-right:8px}
