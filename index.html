@@ -1,23 +1,12 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f2">
-  <meta name="description" content="Rick's collection of UK-friendly recipes, searchable by ingredient, category and time, with source credits.">
-  <title>Rick’s Cookbook</title>
-  <link rel="stylesheet" href="style-v3.css">
-  <script src="app-v3.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5eb"><meta name="description" content="Rick’s collection of UK-friendly recipes, with category contents, searchable recipes and source credits.">
+<title>Rick’s Cookbook</title><link rel="stylesheet" href="style-v4.css"><script src="app-v4.js" defer></script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#recipes" aria-label="Rick's Cookbook home"><span class="brand-mark" aria-hidden="true">R</span><span>Rick’s Cookbook</span></a>
-      <nav aria-label="Main navigation"><a id="nav-recipes" href="#recipes">Recipes</a></nav>
-    </div>
-  </header>
-  <main id="app" tabindex="-1" aria-live="polite"><p class="loading">Loading recipes…</p></main>
-  <footer class="site-footer"><div><strong>Rick’s Cookbook</strong><p>A collection of recipes from cooks and creators. All sources are credited on the recipe pages.</p></div><a href="#recipes">Browse all recipes</a></footer>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+<body data-design="book">
+<header class="site-head"><div class="head-inner"><a class="wordmark" href="#recipes" data-home>Rick’s Cookbook</a><nav aria-label="Cookbook navigation"><a href="#recipes" data-home>Contents</a><a href="#all" data-all>All recipes</a></nav></div></header>
+<main id="app"><p class="loading">Loading recipes…</p></main>
+<footer class="site-footer"><strong>Rick’s Cookbook</strong><span>Recipe sources credited on each page.</span><a href="#recipes" data-home>Contents</a></footer><div id="toast" role="status" aria-live="polite"></div>
+</body></html>
