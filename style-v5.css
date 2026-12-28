@@ -48,3 +48,12 @@ body[data-design=market] .recipe-card .thumb img{width:100%;height:auto;max-heig
 .recipe-photo:has(figcaption) figcaption{margin-top:6px}
 @media(max-width:700px){.search-controls,body[data-design=market] .search-controls{grid-template-columns:1fr 1fr}.search-controls input{grid-column:1/-1}.search-controls select:last-child{grid-column:auto}body[data-design=market] .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.facts,.recipe-top.portrait .facts,.recipe-top.square .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:365px){body[data-design=market] .cards{grid-template-columns:1fr}}
+
+/* Stable photo geometry: known source dimensions reserve space before lazy loading.
+   A lightweight, non-animated CSS skeleton adds no extra network requests. */
+.photo-frame{position:relative;display:block;width:100%;min-width:0;aspect-ratio:var(--photo-ratio);overflow:hidden;background:linear-gradient(140deg,#d9ddca,#e5e6d6 55%,#d9ddca)}
+.photo-frame>img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;object-fit:contain!important;object-position:center!important;opacity:0}
+.photo-frame.photo-ready{background:transparent}
+.photo-frame.photo-ready>img,.photo-frame.photo-failed>img{opacity:1}
+.photo-frame.photo-failed{background:#e2e3d5}
+@media print{.recipe-photo .photo-frame{width:min(100%,calc(180px * var(--photo-ratio-number)));background:transparent}.photo-frame>img{opacity:1!important}}

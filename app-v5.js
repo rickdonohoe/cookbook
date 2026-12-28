@@ -17,7 +17,19 @@ const count=c=>c==='all'?recipes.length:recipes.filter(r=>r.category===c).length
 const route=r=>'#recipe/'+encodeURIComponent(r.id);
 const orientation=wh=>!wh||!wh[1]?'unknown':wh[0]/wh[1]<.90?'portrait':wh[0]/wh[1]>1.25?'landscape':'square';
 const orientationFor=r=>r.image?orientation(sizes[r.image.src]):'none';
-function imageTag(r,eager=false,preview=false){if(!r.image)return '';const wh=sizes[r.image.src],thumb=preview&&wh?.length>=4,src=thumb?'thumb-'+r.image.src:r.image.src;return '<img src="'+esc(src)+'" alt="'+esc(r.title)+'" '+(wh?'width="'+(thumb?wh[2]:wh[0])+'" height="'+(thumb?wh[3]:wh[1])+'" ':'')+'loading="'+(eager?'eager':'lazy')+'" decoding="async"'+(eager?' fetchpriority="high"':'')+'>'}
+// Reserve the loaded photo's exact geometry before any image bytes arrive.
+function photoFrame(img,w,h){return '<span class="photo-frame" style="--photo-ratio:'+w+' / '+h+';--photo-ratio-number:'+(w/h)+'">'+img+'</span>'}
+function settlePhoto(img){if(!(img instanceof HTMLImageElement)||!img.complete)return;const frame=img.closest('.photo-frame');if(!frame)return;frame.classList.toggle('photo-ready',img.naturalWidth>0);frame.classList.toggle('photo-failed',!img.naturalWidth)}
+function settlePhotos(root){root.querySelectorAll('.photo-frame img').forEach(settlePhoto)}
+app.addEventListener('load',e=>settlePhoto(e.target),true);
+app.addEventListener('error',e=>settlePhoto(e.target),true);
+function imageTag(r,eager=false,preview=false){
+ if(!r.image)return '';
+ const wh=sizes[r.image.src],thumb=preview&&wh?.length>=4,src=thumb?'thumb-'+r.image.src:r.image.src,w=wh?.[thumb?2:0],h=wh?.[thumb?3:1];
+ const known=Number.isFinite(w)&&w>0&&Number.isFinite(h)&&h>0;
+ const img='<img src="'+esc(src)+'" alt="'+esc(r.title)+'" '+(known?'width="'+w+'" height="'+h+'" ':'')+'loading="'+(eager?'eager':'lazy')+'" decoding="async"'+(eager?' fetchpriority="high"':'')+'>';
+ return design==='market'&&known?photoFrame(img,w,h):img;
+}
 function imageLink(r,className='thumb',eager=false){return r.image?'<a class="'+className+' '+orientationFor(r)+'" href="'+route(r)+'" tabindex="-1" aria-hidden="true">'+imageTag(r,eager,!eager)+'</a>':''}
 function detailPhoto(r){if(!r.image)return '';const sameCredit=r.image.url===r.source.links?.[0]?.url||r.image.credit===r.source.name||r.image.credit?.startsWith(r.source.name+' · ');return '<figure class="recipe-photo '+orientationFor(r)+'">'+imageTag(r,true)+(sameCredit?'':'<figcaption>Photo: '+(r.image.url?external(r.image.url,r.image.credit):esc(r.image.credit))+'</figcaption>')+'</figure>'}
 function titleLink(r){return '<a class="recipe-link" href="'+route(r)+'">'+esc(r.title)+'</a>'}
@@ -51,6 +63,7 @@ function renderResults(){
  }else{
   el.innerHTML='<div class="cards flat-list">'+list.map(card).join('')+'</div>';
  }
+ settlePhotos(el);
 }
 function renderHome(){
  active=null;app.innerHTML='<div class="container home-layout">'+landing()+'<section class="catalog" id="catalog"><header class="catalog-head"><div class="catalog-heading"><h1 id="catalog-title">Recipe index</h1><div class="result-info"><span id="result-count" aria-live="polite"></span><button id="reset-filters" data-reset-filters hidden>Clear filters</button></div></div>'+controls()+'</header><div id="results" aria-label="Recipes"></div></section></div>';document.title='Rick’s Cookbook';renderResults();
@@ -65,6 +78,7 @@ function detail(r){
  const groups=r.ingredients.map(g=>'<section class="ingredient-group">'+(g.name?'<h3>'+esc(g.name)+'</h3>':'')+g.items.map(text=>{const n=i++;return '<label class="ingredient"><input type="checkbox" data-ingredient="'+n+'" '+(selected.has(n)?'checked':'')+'><span>'+esc(text)+'</span></label>'}).join('')+'</section>').join('');
  const credit='<p class="credit-line">'+source(r)+'</p>';
  app.innerHTML='<article class="container recipe-page" data-recipe-id="'+esc(r.id)+'"><div class="recipe-nav"><a href="#category/'+esc(r.category)+'">‹ '+esc(cats[r.category])+' recipes</a><div><button data-copy>Copy recipe link</button><button data-print>Print recipe</button></div></div><header class="recipe-top '+orientationFor(r)+'"><div class="recipe-intro"><a class="category-label" href="#category/'+esc(r.category)+'">'+esc(cats[r.category])+'</a><h1>'+esc(r.title)+'</h1>'+owner(r)+credit+'<div class="facts">'+fact.map(([k,v,n])=>'<div class="fact"><span>'+esc(k)+'</span><strong>'+esc(v)+'</strong>'+(n?'<small>'+esc(n)+'</small>':'')+'</div>').join('')+'</div></div>'+detailPhoto(r)+'</header>'+(r.nutrition.basis?'<aside class="nutrition">'+esc(r.nutrition.basis)+'</aside>':'')+'<div class="recipe-body"><section class="ingredients"><div class="ingredient-head"><h2>Ingredients</h2><button data-reset-checks>Clear</button></div><p class="progress" id="ingredient-progress">'+selected.size+' of '+i+' checked</p>'+groups+'</section><section class="method"><h2>Method</h2><ol>'+r.method.map(s=>'<li><span>'+esc(s)+'</span></li>').join('')+'</ol>'+notes(r)+'</section></div></article>';
+ settlePhotos(app);
  const img=app.querySelector('.recipe-photo img');if(img){const adapt=()=>{if(img.naturalWidth&&img.naturalHeight){const cls=orientation([img.naturalWidth,img.naturalHeight]);const top=img.closest('.recipe-top');if(!top)return;top.classList.remove('portrait','landscape','square','unknown');top.classList.add(cls);img.closest('.recipe-photo').classList.remove('portrait','landscape','square','unknown');img.closest('.recipe-photo').classList.add(cls)}};if(img.complete)adapt();img.addEventListener('load',adapt)}
 }
 function notes(r){return (r.servingIdeas.length?'<section class="notes"><h3>Serving ideas</h3><ul>'+r.servingIdeas.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></section>':'')+(r.notes.length?'<section class="notes"><h3>Recipe notes</h3><ul>'+r.notes.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></section>':'')}
