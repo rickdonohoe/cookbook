@@ -6,7 +6,6 @@
     "yield": "16 bars",
     "servings": null,
     "totalMinutes": null,
-    "timing": "Cook: 0 min",
     "tags": [
       "snack",
       "no-bake",
@@ -38,7 +37,7 @@
       "basis": "Publisher estimate per bar (1 of 16)."
     },
     "source": {
-      "name": "BBC Food / Dr Rupy Aujla",
+      "name": "Dr Rupy Aujla (BBC Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -48,14 +47,19 @@
       ]
     },
     "notes": [
-      "Original no-bake batch retained to fit the tin."
+      "Chill or freeze until firm before slicing."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-apricot-and-chocolate-bars.webp",
       "credit": "BBC Food / Dr Rupy Aujla",
       "url": "https://www.bbc.co.uk/food/recipes/apricot_and_chocolate_85056"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "prepLabel": "Under 30 min",
+    "cookLabel": "No cooking",
+    "totalLabel": "30–90 min including chilling"
   },
   {
     "id": "aubergine-parmigiana",
@@ -64,7 +68,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "Italian",
       "bake"
@@ -113,10 +116,10 @@
       "kcal": 390,
       "protein": 20,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
-      "name": "BBC Food / Donal Skehan",
+      "name": "Donal Skehan (BBC Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -126,14 +129,19 @@
       ]
     },
     "notes": [
-      "Original yield; verified against archived BBC Food recipe PDF."
+      "For a vegetarian dish, choose hard cheese made without animal rennet."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-aubergine-parmigiana.webp",
       "credit": "BBC Food / Donal Skehan",
       "url": "https://www.bbc.co.uk/food/recipes/aubergine_parmigiana_57566"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "prepLabel": "Under 30 min",
+    "cookLabel": "30–60 min",
+    "totalLabel": "Up to 1 hr 30 min"
   },
   {
     "id": "avocado-and-black-bean-quesadillas",
@@ -142,7 +150,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 25,
-    "timing": "Prep: 10 min, Cook: 15 min, Total: 25 min",
     "tags": [
       "Mexican",
       "vegetarian",
@@ -192,7 +199,7 @@
       "kcal": 615,
       "protein": 22,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes medium flour tortillas and about 300 g avocado flesh in total; excludes optional accompaniments. Approximate; varies with brands and preparation."
+      "basis": "Assumes medium flour tortillas and about 300 g avocado flesh in total; excludes optional accompaniments. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Simply Recipes",
@@ -205,9 +212,11 @@
       ]
     },
     "notes": [
-      "Original four portions; cheese and onion volume conversions approximate. Queso fresco substitution optional."
+      "Queso fresco is an optional cheese alternative."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "prepMinutes": 10,
+    "cookMinutes": 15
   },
   {
     "id": "baked-cajun-feta-orzo",
@@ -215,8 +224,7 @@
     "category": "chicken",
     "yield": "4 portions",
     "servings": 4,
-    "totalMinutes": null,
-    "timing": "Cook: 30 min",
+    "totalMinutes": 30,
     "tags": [
       "Cajun",
       "pasta",
@@ -240,14 +248,14 @@
     "method": [
       "Heat oven to 180°C (160°C fan approximation). Place chicken and feta in a large baking dish; drizzle oil and season with Cajun spice. Add tomatoes and bake 20 minutes.",
       "Mix spinach into tomato juices and bake another 10 minutes, ensuring the chicken is cooked through.",
-      "Boil orzo until al dente and drain. Rinse cold as in the original.",
+      "Boil orzo until al dente and drain. Rinse under cold water.",
       "Mash feta and tomatoes, shred chicken, and mix through orzo and basil. Season to taste."
     ],
     "nutrition": {
       "kcal": 500,
       "protein": 37,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes dry orzo, chicken breast and feta. Approximate; varies with brands and preparation."
+      "basis": "Includes dry orzo, chicken breast and feta. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Good Bite",
@@ -259,24 +267,23 @@
         }
       ]
     },
-    "notes": [
-      "Retained original four portions."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-baked-cajun-feta-orzo.webp",
       "credit": "The Good Bite",
       "url": "https://www.thegoodbite.co.uk/recipes/baked-cajun-feta-orzo/"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "bbq-salmon-bowls-with-mango-avocado-salsa",
-    "title": "BBQ salmon bowls with mango avocado salsa",
+    "title": "BBQ salmon bowls with mango and avocado salsa",
     "category": "seafood",
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 25,
-    "timing": "Prep: 15 min, Cook: 10 min, Total: 25 min",
     "tags": [
       "rice",
       "bowls",
@@ -317,16 +324,16 @@
       }
     ],
     "method": [
-      "Combine salsa ingredients and season. Cook rice per packet.",
+      "Combine salsa ingredients and season. Cook the rice according to the packet instructions.",
       "Heat oven to 245°C (225°C fan approximation) and line a baking tray. Mix the spices and oil; rub over salmon, skin-side down.",
-      "Roast 6–12 minutes, checking for cooked-through, flaking fish; thickness determines timing.",
+      "Roast 6–12 minutes, checking for fish that is cooked through and flakes easily; thickness determines timing.",
       "Serve portions of salmon over rice with salsa."
     ],
     "nutrition": {
       "kcal": 930,
       "protein": 52,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes rice, full salmon quantity, mango and avocado salsa. Fruit sizes and salmon fat content vary. Approximate; varies with brands and preparation."
+      "basis": "Includes rice, full salmon quantity, mango and avocado salsa. Fruit sizes and salmon fat content vary. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Pinch of Yum",
@@ -338,15 +345,15 @@
         }
       ]
     },
-    "notes": [
-      "Choose top end of source salmon range for four; dry rice volume converted approximately."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-bbq-salmon-bowls-with-mango-avocado-salsa.webp",
       "credit": "Pinch of Yum",
       "url": "https://pinchofyum.com/bbq-salmon-mango-salsa"
-    }
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 10
   },
   {
     "id": "best-ever-chocolate-brownies",
@@ -355,7 +362,6 @@
     "yield": "16 squares",
     "servings": null,
     "totalMinutes": 60,
-    "timing": "Prep: 25 min, Cook: 35 min",
     "tags": [
       "baking",
       "chocolate"
@@ -386,10 +392,10 @@
       "kcal": 285,
       "protein": 4,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One of 16 squares; includes all chocolate, butter and sugar. Approximate; varies with brands and preparation."
+      "basis": "Per square; includes all chocolate, butter and sugar. Approximate; varies with brands and preparation."
     },
     "source": {
-      "name": "Good Food / Orlando Murrin",
+      "name": "Orlando Murrin (Good Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -398,15 +404,15 @@
         }
       ]
     },
-    "notes": [
-      "Original baking batch retained to preserve the tin geometry and texture."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-best-ever-chocolate-brownies.webp",
       "credit": "Good Food / Orlando Murrin",
       "url": "https://www.bbcgoodfood.com/recipes/best-ever-brownies"
-    }
+    },
+    "prepMinutes": 25,
+    "cookMinutes": 35
   },
   {
     "id": "blackened-fish-tacos",
@@ -415,7 +421,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 14,
-    "timing": "Prep: 8 min, Cook: 6 min, Total: 14 min",
     "tags": [
       "Mexican-inspired",
       "tacos",
@@ -467,7 +472,7 @@
       "kcal": 493,
       "protein": 31,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo; excludes optional toppings."
+      "basis": "Excludes optional toppings."
     },
     "source": {
       "name": "Emily English",
@@ -488,24 +493,24 @@
       ]
     },
     "notes": [
-      "Original yield: 2; scaled to four portions where needed.",
-      "Makes 12 tacos; cook the fish in batches as needed."
+      "Cook the fish in batches if necessary."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-blackened-fish-tacos.webp",
       "credit": "Emily English · So Good Express, p. 147",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 8,
+    "cookMinutes": 6
   },
   {
     "id": "chicken-and-date-koftas",
-    "title": "Chicken and date koftas with garlic yoghurt and butter bean tomato salad",
+    "title": "Chicken and date koftas with garlic yoghurt and a butter bean and tomato salad",
     "category": "chicken",
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 22,
-    "timing": "Prep: 10 min, Cook: 12 min, Total: 22 min",
     "tags": [
       "Middle Eastern-inspired",
       "meal prep"
@@ -557,7 +562,7 @@
       "kcal": 464,
       "protein": 34,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo, including the yoghurt and salad."
+      "basis": "Including the yoghurt and salad."
     },
     "source": {
       "name": "Emily English",
@@ -577,15 +582,15 @@
         }
       ]
     },
-    "notes": [
-      "Original yield: 4; scaled to four portions where needed."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-chicken-and-date-koftas.webp",
       "credit": "Emily English · So Good Express, p. 119",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 12
   },
   {
     "id": "chicken-and-leek-soup",
@@ -594,7 +599,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 45,
-    "timing": "Prep: 15 min, Cook: 30 min, Total: 45 min",
     "tags": [
       "soup",
       "chicken",
@@ -625,14 +629,14 @@
     ],
     "method": [
       "Fry leek, carrot and celery in butter and oil for 5–7 minutes, then add garlic for 1–2 minutes. Add herbs and seasonings for a minute.",
-      "Pour in stock and stock powder, bring to boil, add pasta and simmer 8–10 minutes.",
+      "Pour in stock and stock powder, bring to the boil, add pasta and simmer 8–10 minutes.",
       "Add lemon, chicken and spinach, simmer 2–3 minutes until piping hot. Mix in cheese and dill and season to taste."
     ],
     "nutrition": {
       "kcal": 359,
       "protein": 34,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Craving Home Cooked",
@@ -644,15 +648,15 @@
         }
       ]
     },
-    "notes": [
-      "Halved from eight servings; US cup weights approximate."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-chicken-and-leek-soup.webp",
       "credit": "Craving Home Cooked",
       "url": "https://cravinghomecooked.com/chicken-and-leek-soup/"
-    }
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 30
   },
   {
     "id": "chicken-salad-with-creamy-miso-peanut-sauce",
@@ -661,7 +665,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 20,
-    "timing": "Total: 20 min",
     "tags": [
       "Asian-inspired",
       "peanut",
@@ -705,7 +708,7 @@
       "kcal": 570,
       "protein": 45,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes 800 g total edible boneless skinless thigh meat and includes the peanut dressing. Approximate; varies with brands and preparation."
+      "basis": "Assumes 800 g total edible boneless skinless thigh meat and includes the peanut dressing. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Delizabeth",
@@ -718,14 +721,16 @@
       ]
     },
     "notes": [
-      "Doubled from two; use reduced-salt soy if preferred but original amounts retained."
+      "Use reduced-salt soy sauce if preferred."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-chicken-salad-with-creamy-miso-peanut-sauce.webp",
       "credit": "Delizabeth",
       "url": "https://delizabeth.com/en/recipe/chicken-salad-with-creamy-miso-peanut-sauce/"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "chimichurri",
@@ -734,7 +739,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 8,
-    "timing": "Prep: 8 min, Cook: 0 min, Total: 8 min",
     "tags": [
       "Argentinian",
       "sauce",
@@ -763,7 +767,7 @@
       "kcal": 175,
       "protein": 1,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the saved sauce batch, including all olive oil; not a main meal. Approximate; varies with brands and preparation."
+      "basis": "Including all olive oil; not a main meal. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Simply Recipes",
@@ -775,10 +779,10 @@
         }
       ]
     },
-    "notes": [
-      "Retained original sauce yield; parsley is a packed-cup conversion."
-    ],
-    "servingIdeas": []
+    "notes": [],
+    "servingIdeas": [],
+    "prepMinutes": 8,
+    "cookMinutes": 0
   },
   {
     "id": "chinese-garlic-beef-broccoli-bowls",
@@ -787,7 +791,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 15,
-    "timing": "Prep: 5 min, Cook: 10 min, Total: 15 min",
     "tags": [
       "Chinese-inspired",
       "stir-fry",
@@ -833,13 +836,13 @@
       "Heat a large wok with a little oil and sear beef strips over high heat for 1–2 minutes in batches. Remove.",
       "Steam-fry broccoli with a splash of water and the lid on for 2–3 minutes. Add garlic and fry 30 seconds.",
       "Return beef and add sauce. Stir-fry 1–2 minutes until coated and thickened, then mix in most spring onions.",
-      "Heat the rice to packet instructions, divide into bowls and add beef, broccoli, remaining onions and optional sesame seeds."
+      "Heat the rice according to the packet instructions, divide into bowls and add beef, broccoli, remaining onions and optional sesame seeds."
     ],
     "nutrition": {
       "kcal": 480,
       "protein": 37,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo."
+      "basis": ""
     },
     "source": {
       "name": "Emily English",
@@ -860,15 +863,16 @@
       ]
     },
     "notes": [
-      "Original yield: 2; scaled to four portions where needed.",
-      "Optional tenderising adds 15–20 minutes."
+      "Allow another 15–20 minutes if tenderising the beef."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-chinese-garlic-beef-broccoli-bowls.webp",
       "credit": "Emily English · So Good Express, p. 108",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 10
   },
   {
     "id": "chinese-hot-oil-noodles",
@@ -877,7 +881,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 15,
-    "timing": "Prep: 5 min, Cook: 10 min, Total: 15 min",
     "tags": [
       "Chinese",
       "noodles",
@@ -910,7 +913,7 @@
       "kcal": 715,
       "protein": 15,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes dry wheat noodles and includes the full measured oil. Approximate; varies with brands and preparation."
+      "basis": "Assumes dry wheat noodles and includes the full measured oil. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Woks of Life",
@@ -922,15 +925,15 @@
         }
       ]
     },
-    "notes": [
-      "Scaled from one serving; use four heatproof bowls to distribute the hot oil safely."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-chinese-hot-oil-noodles.webp",
       "credit": "The Woks of Life",
       "url": "https://thewoksoflife.com/hot-oil-noodles-you-po-mian/"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 10
   },
   {
     "id": "creamy-mushroom-and-spinach-gnocchi",
@@ -939,7 +942,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 30,
-    "timing": "Prep: 10 min, Cook: 20 min, Total: 30 min",
     "tags": [
       "Italian",
       "one-pan",
@@ -966,7 +968,7 @@
       }
     ],
     "method": [
-      "Fry onion in oil for 5 minutes, add mushrooms, garlic and herbs and cook another 5.",
+      "Fry onion in oil for 5 minutes, add mushrooms, garlic and herbs and cook for another 5 minutes.",
       "Stir in mustard and wine and let reduce briefly.",
       "Add cream and gnocchi, cover once simmering and cook gently for 3 minutes.",
       "Stir in spinach and cover for 3 more minutes. Finish with Parmesan, seasoning and parsley; cook longer if gnocchi is still firm."
@@ -975,7 +977,7 @@
       "kcal": 517,
       "protein": 13,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Salt & Lavender",
@@ -988,14 +990,16 @@
       ]
     },
     "notes": [
-      "US cup and ounce conversions are approximate; use shelf-stable gnocchi."
+      "Use shelf-stable gnocchi."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-creamy-mushroom-and-spinach-gnocchi.webp",
       "credit": "Salt & Lavender",
       "url": "https://www.saltandlavender.com/creamy-mushroom-spinach-gnocchi/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 20
   },
   {
     "id": "creamy-red-pepper-blender-pasta",
@@ -1004,7 +1008,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 20,
-    "timing": "Prep: 5 min, Cook: 15 min, Total: 20 min",
     "tags": [
       "pasta",
       "quick"
@@ -1043,7 +1046,7 @@
       "kcal": 564,
       "protein": 18,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo."
+      "basis": ""
     },
     "source": {
       "name": "Emily English",
@@ -1063,15 +1066,15 @@
         }
       ]
     },
-    "notes": [
-      "Original yield: 2; scaled to four portions where needed."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-creamy-red-pepper-blender-pasta.webp",
       "credit": "Emily English · So Good Express",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 15
   },
   {
     "id": "crispy-baked-chicken-wings",
@@ -1080,7 +1083,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 50,
-    "timing": "Prep: 5 min, Cook: 45 min, Total: 50 min",
     "tags": [
       "wings",
       "oven",
@@ -1110,7 +1112,7 @@
       "kcal": 320,
       "protein": 18,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes around 400 g edible meat from bone-in wings and includes measured butter and flour. Approximate; varies with brands and preparation."
+      "basis": "Assumes around 400 g edible meat from bone-in wings and includes measured butter and flour. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Cookie Rookie",
@@ -1123,14 +1125,16 @@
       ]
     },
     "notes": [
-      "Original serves four as a snack, not four main courses."
+      "Ideal as a snack or as part of a larger meal."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-crispy-baked-chicken-wings.webp",
       "credit": "The Cookie Rookie",
       "url": "https://www.thecookierookie.com/simple-spiced-baked-chicken-wings/"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 45
   },
   {
     "id": "crispy-chilli-beef",
@@ -1138,8 +1142,7 @@
     "category": "beef",
     "yield": "4 portions",
     "servings": 4,
-    "totalMinutes": null,
-    "timing": "Cook: 45 min",
+    "totalMinutes": 45,
     "tags": [
       "Chinese-inspired",
       "takeaway"
@@ -1197,7 +1200,7 @@
       "kcal": 710,
       "protein": 26,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch including the approved rice quantity; assumes around 80 g of the flour adheres and most measured sauce/oil is consumed. Approximate; varies with brands and preparation."
+      "basis": "Including rice; assumes around 80 g of the flour adheres and most measured sauce/oil is consumed. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Good Bite",
@@ -1209,15 +1212,15 @@
         }
       ]
     },
-    "notes": [
-      "Scaled x4/3. Adapted: 1 onion, 1 pepper and 300 g dry rice for four, where the source quantities were ambiguous or missing. Egg quantity rounded for practicality."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-crispy-chilli-beef.webp",
       "credit": "The Good Bite",
       "url": "https://www.thegoodbite.co.uk/recipes/crispy-chilli-beef/"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "crispy-gnocchi-puttanesca",
@@ -1226,7 +1229,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "Italian",
       "vegan",
@@ -1263,13 +1265,13 @@
     "method": [
       "Fry garlic in the sauce oil for 30 seconds, add capers, olives and chilli for another minute, then stir in tomatoes. Simmer the sauce on the hob for 10–15 minutes while preparing the gnocchi, stirring occasionally until slightly thickened.",
       "Boil gnocchi 2–3 minutes and drain. Melt vegan butter with oil; fry chopped garlic until golden, remove garlic, and fry gnocchi until crisp.",
-      "Drain excess oil and toss gnocchi with nutritional yeast, basil and seasoning. Stir maple syrup and basil into sauce, taste and serve the gnocchi atop it."
+      "Drain excess oil and toss gnocchi with nutritional yeast, basil and seasoning. Stir maple syrup and basil into sauce, taste and serve the gnocchi on top."
     ],
     "nutrition": {
       "kcal": 510,
       "protein": 9,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes measured oil and vegan butter; varies with gnocchi and olives. Approximate; varies with brands and preparation."
+      "basis": "Includes measured oil and vegan butter; varies with gnocchi and olives. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "BOSH!",
@@ -1282,14 +1284,16 @@
       ]
     },
     "notes": [
-      "BOSH search result verifies the four-serving ingredient card. Adapted: simmering the sauce on the hob instead of roasting because the source oven temperature was unavailable."
+      "The sauce can be simmered on the hob instead of roasted."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-crispy-gnocchi-puttanesca.webp",
       "credit": "BOSH!",
       "url": "https://www.bosh.tv/recipes/crispy-gnocchi-puttanesca"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "crispy-rice-bowls-with-coconut-chicken",
@@ -1298,7 +1302,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 40,
-    "timing": "Prep: 20 min, Cook: 20 min, Total: 40 min",
     "tags": [
       "Asian-inspired",
       "bowls",
@@ -1345,7 +1348,7 @@
         ]
       },
       {
-        "name": "Bang Bang sauce",
+        "name": "Bang bang sauce",
         "items": [
           "240 ml mayonnaise",
           "4 tbsp sweet chilli sauce",
@@ -1370,7 +1373,7 @@
       "kcal": 1660,
       "protein": 32,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the full batch; assumes 600 g total coconut-coated chicken tenders and all measured oils, mayonnaise and sauces are consumed; excludes optional toppings. Leftover sauce can reduce calories substantially. Approximate; varies with brands and preparation."
+      "basis": "Assumes 600 g total coconut-coated chicken tenders and all measured oils, mayonnaise and sauces are consumed; excludes optional toppings. Leftover sauce can reduce calories substantially. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Bad Batch Baking",
@@ -1387,14 +1390,16 @@
       ]
     },
     "notes": [
-      "Doubled from two bowls; cooked-rice weights and vegetable volume conversions approximate. Use fresh chilled rice that has been cooled promptly and stored safely."
+      "If using cooked rice, cool promptly and refrigerate before use."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-crispy-rice-bowls-with-coconut-chicken.webp",
       "credit": "Bad Batch Baking",
       "url": "https://badbatchbaking.com/crispy-rice-bowls-with-coconut-chicken/"
-    }
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 20
   },
   {
     "id": "fragrant-chicken-laksa",
@@ -1403,7 +1408,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 40,
-    "timing": "Total: 40 min",
     "tags": [
       "Thai-inspired",
       "noodles",
@@ -1435,7 +1439,7 @@
     "method": [
       "Dice peppers, slice spring onions and chilli, grate garlic and zest the lime.",
       "Fry peppers, garlic, chilli and half the spring onions for 2 minutes, then stir in curry paste for 1 minute. Add coconut milk, stock powder and hot water.",
-      "Independently stir in peanut butter and a little sugar; simmer 10 minutes.",
+      "Stir in the peanut butter and a little sugar; simmer 10 minutes.",
       "Stir-fry chicken with lime zest and seasoning for 8–10 minutes until cooked through.",
       "Add noodles to the laksa and cook around 4 minutes, thinning with water if needed. Return chicken, heat through and adjust with lime juice and seasoning.",
       "Serve with coriander and reserved spring onions."
@@ -1444,7 +1448,7 @@
       "kcal": 722,
       "protein": 37,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "HelloFresh",
@@ -1457,14 +1461,16 @@
       ]
     },
     "notes": [
-      "Scaled x2; meal-kit sachet size for peanut butter is unspecified, so the amount is an estimate. Check stock and noodles on packaging."
+      "Adjust the peanut butter to taste. Check the stock and noodle packet instructions."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-fragrant-chicken-laksa.webp",
       "credit": "HelloFresh",
       "url": "https://www.hellofresh.co.uk/recipes/fragrant-chicken-laksa-wk44-59b01c7830a03b7fb7310a82"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "french-onion-soup",
@@ -1473,7 +1479,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 125,
-    "timing": "Prep: 30 min, Cook: 95 min, Total: 125 min",
     "tags": [
       "French",
       "soup",
@@ -1514,7 +1519,7 @@
       "kcal": 615,
       "protein": 15,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes Gruyère and approximately 200 g total baguette, measured butter and oil. Approximate; varies with brands and preparation."
+      "basis": "Includes Gruyère and approximately 200 g total baguette, measured butter and oil. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Kitchen Sanctuary",
@@ -1526,10 +1531,10 @@
         }
       ]
     },
-    "notes": [
-      "Retained four portions."
-    ],
-    "servingIdeas": []
+    "notes": [],
+    "servingIdeas": [],
+    "prepMinutes": 30,
+    "cookMinutes": 95
   },
   {
     "id": "fresh-tomato-salsa",
@@ -1538,7 +1543,6 @@
     "yield": "about 750–950 ml",
     "servings": null,
     "totalMinutes": 15,
-    "timing": "Prep: 15 min, Cook: 0 min, Total: 15 min",
     "tags": [
       "Mexican",
       "dip",
@@ -1567,7 +1571,7 @@
       "kcal": 5,
       "protein": 0,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. A 30 ml dip serving from the practical batch yield; protein is less than 1 g. Approximate; varies with brands and preparation."
+      "basis": "A 30 ml dip serving from the practical batch yield; protein is less than 1 g. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Simply Recipes",
@@ -1580,9 +1584,11 @@
       ]
     },
     "notes": [
-      "Original practical dip batch retained; volume depends on tomato size."
+      "The finished volume depends on the size of the tomatoes."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "prepMinutes": 15,
+    "cookMinutes": 0
   },
   {
     "id": "garlic-and-rosemary-chicken-with-gnocchi",
@@ -1591,7 +1597,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 25,
-    "timing": "Total: 25 min",
     "tags": [
       "Italian",
       "gnocchi",
@@ -1612,7 +1617,7 @@
           "60 g unsalted butter",
           "570 g fresh gnocchi",
           "basil leaves",
-          "grated pecorino"
+          "grated Pecorino"
         ]
       }
     ],
@@ -1620,13 +1625,13 @@
       "Crush half the garlic with salt, rosemary and lemon zest to make a paste and rub over chicken.",
       "Brown chicken in olive oil over high heat about 2 minutes each side.",
       "Move chicken aside in the pan; fry rest of garlic and tomatoes with extra virgin oil and butter. Reduce heat and cook around 10 minutes until chicken is fully cooked and tomatoes softened.",
-      "Boil gnocchi until floating (1–2 minutes) and transfer to chicken pan; toss with juices and serve with basil and pecorino."
+      "Boil gnocchi until floating (1–2 minutes) and transfer to chicken pan; toss with juices and serve with basil and Pecorino."
     ],
     "nutrition": {
       "kcal": 675,
       "protein": 36,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about 480 g total chicken breast, 30 g Pecorino and a tablespoon of additional cooking oil. Approximate; varies with brands and preparation."
+      "basis": "Assumes about 480 g total chicken breast, 30 g Pecorino and a tablespoon of additional cooking oil. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Donal Skehan",
@@ -1639,9 +1644,11 @@
       ]
     },
     "notes": [
-      "Doubled from two, using a large pan or cooking chicken in batches."
+      "Use a large pan or cook the chicken in batches."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "gochujang-chicken-noodle-traybake",
@@ -1650,7 +1657,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 62,
-    "timing": "Total: 62 min",
     "tags": [
       "Korean-inspired",
       "traybake",
@@ -1676,7 +1682,7 @@
       }
     ],
     "method": [
-      "Heat oven to 200°C (180°C fan approximation). Slice garlic and ginger, quarter cabbage lengthways, and put them with chicken in a 25 x 30 cm tray. Coat with paste, oil, vinegar and pepper; lay chicken skin up.",
+      "Heat oven to 200°C (180°C fan approximation). Slice garlic and ginger, quarter cabbage lengthways, and put them with chicken in a 25 x 30 cm tray. Coat with paste, oil, vinegar and pepper; lay chicken skin-side up.",
       "Roast 30 minutes. Soak noodles in boiling water for 1 minute.",
       "Transfer noodles to tray and coat with pan juices, tucking them around the chicken. Trim spring onions, reserve chopped green tops and place the rest in the tray.",
       "Add cold water, scatter sesame seeds and roast another 20 minutes, until chicken is fully cooked, cabbage tender and noodles hydrated. Garnish with reserved spring onion tops."
@@ -1685,7 +1691,7 @@
       "kcal": 549,
       "protein": 30.1,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Jamie Oliver",
@@ -1697,15 +1703,15 @@
         }
       ]
     },
-    "notes": [
-      "Retained four portions and tray size."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-gochujang-chicken-noodle-traybake.webp",
       "credit": "Jamie Oliver",
       "url": "https://www.jamieoliver.com/recipes/chicken/gochujang-chicken-noodle-traybake"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "gochujang-chicken-thighs",
@@ -1714,7 +1720,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 50,
-    "timing": "Prep: 30 min, Cook: 10 min, Total: 50 min",
     "tags": [
       "Korean-inspired",
       "grill",
@@ -1748,7 +1753,7 @@
       "kcal": 352,
       "protein": 45,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Carmy",
@@ -1760,15 +1765,15 @@
         }
       ]
     },
-    "notes": [
-      "Retained four portions."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-gochujang-chicken-thighs.webp",
       "credit": "Carmy",
       "url": "https://carmyy.com/gochujang-chicken-thighs/"
-    }
+    },
+    "prepMinutes": 30,
+    "cookMinutes": 10
   },
   {
     "id": "homemade-chicken-ramen",
@@ -1777,7 +1782,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 60,
-    "timing": "Prep: 15 min, Cook: 45 min, Total: 60 min",
     "tags": [
       "Japanese-inspired",
       "noodles",
@@ -1807,7 +1811,7 @@
     ],
     "method": [
       "Set oven to 190°C (170°C fan). Season chicken and brown in butter, skin-side down for 5–7 minutes then 4–5 minutes other side. Roast for 15–20 minutes until cooked through.",
-      "Fry garlic and ginger in oil, then add soy and mirin for a minute. Pour in stock, bring to boil and simmer 5 minutes before adding mushrooms; simmer 10 minutes more.",
+      "Fry garlic and ginger in oil, then add soy and mirin for a minute. Pour in stock, bring to the boil and simmer 5 minutes before adding mushrooms; simmer 10 minutes more.",
       "Boil eggs for 7–8 minutes, chill in iced water, peel and halve.",
       "Cook noodles for 2–3 minutes or per packet. Divide among bowls with sliced chicken and broth; finish with spring onions, chilli and eggs."
     ],
@@ -1815,7 +1819,7 @@
       "kcal": 825,
       "protein": 51,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes 600 g total chicken breast and includes dry noodles, eggs, oils and broth. Approximate; varies with brands and preparation."
+      "basis": "Assumes 600 g total chicken breast and includes dry noodles, eggs, oils and broth. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Fork Knife Swoon",
@@ -1828,23 +1832,24 @@
       ]
     },
     "notes": [
-      "Scaled x2; use a sufficiently large pan and roast in batches if needed."
+      "Use a large pan or roast the chicken in batches if necessary."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-homemade-chicken-ramen.webp",
       "credit": "Fork Knife Swoon",
       "url": "https://www.forkknifeswoon.com/simple-homemade-chicken-ramen/"
-    }
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 45
   },
   {
     "id": "korean-vegetable-pancakes-yachaejeon",
-    "title": "Korean vegetable pancakes yachaejeon",
+    "title": "Korean vegetable pancakes (yachaejeon)",
     "category": "vegetarian",
     "yield": "4 portions",
     "servings": 4,
-    "totalMinutes": null,
-    "timing": "Cook: 24 min",
+    "totalMinutes": 24,
     "tags": [
       "Korean",
       "vegan",
@@ -1893,7 +1898,7 @@
       "kcal": 310,
       "protein": 7,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about three tablespoons of frying oil is used/consumed; includes dipping sauce. Approximate; varies with brands and preparation."
+      "basis": "Assumes about three tablespoons of frying oil is used/consumed; includes dipping sauce. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Maangchi",
@@ -1906,9 +1911,11 @@
       ]
     },
     "notes": [
-      "Doubled from two; make two pancakes rather than doubling thickness, so cooking time is per pancake."
+      "Cook each pancake separately so it stays thin and crisp."
     ],
-    "servingIdeas": []
+    "servingIdeas": [],
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "lemon-chicken-soup",
@@ -1917,7 +1924,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 25,
-    "timing": "Prep: 10 min, Cook: 15 min, Total: 25 min",
     "tags": [
       "Greek-inspired",
       "soup",
@@ -1955,7 +1961,7 @@
       "kcal": 323,
       "protein": 31,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo."
+      "basis": ""
     },
     "source": {
       "name": "Emily English",
@@ -1976,15 +1982,16 @@
       ]
     },
     "notes": [
-      "Original yield: 4; scaled to four portions where needed.",
-      "Optional shortcut: use about 250 g frozen soffritto instead of the onion, carrots and celery."
+      "For a shortcut, use around 250 g frozen soffritto instead of the onion, carrots and celery."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-lemon-chicken-soup.webp",
       "credit": "Emily English · So Good Express, p. 116",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 15
   },
   {
     "id": "mary-berry-s-lasagne-al-forno",
@@ -1993,7 +2000,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "Italian",
       "bake",
@@ -2037,7 +2043,7 @@
     ],
     "method": [
       "Heat oven to 160°C (140°C fan approximation). Brown beef in oil and set aside; soften onion, celery and garlic, then return meat and stir in flour.",
-      "Add stock, jelly, purée, thyme and tomatoes; bring to boil, cover and oven-braise for 1–1½ hours.",
+      "Add stock, jelly, purée, thyme and tomatoes; bring to the boil, cover and oven-braise for 1–1½ hours.",
       "Make white sauce by cooking butter and flour 1 minute, gradually whisking in hot milk until thick, then adding mustard, Parmesan and seasoning.",
       "Layer a third of each sauce, pasta, another third of each sauce, pasta and final sauces in a shallow roughly 1.2 litre dish. Top with Cheddar.",
       "For the source’s six-hour rest, cool promptly and refrigerate rather than leaving it out. Bake at 200°C (180°C fan approximation) around 45 minutes until piping hot, bubbling and pasta tender."
@@ -2046,10 +2052,10 @@
       "kcal": 600,
       "protein": 33,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes typical beef mince and about 120 g dry lasagne sheets. Approximate; varies with brands and preparation."
+      "basis": "Assumes typical beef mince and about 120 g dry lasagne sheets. Approximate; varies with brands and preparation."
     },
     "source": {
-      "name": "BBC Food / Mary Berry",
+      "name": "Mary Berry (BBC Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -2059,14 +2065,16 @@
       ]
     },
     "notes": [
-      "Halved from source 6–8 as four moderate portions, retaining lower dish depth and original cooking time as a starting point; check doneness."
+      "For best results, refrigerate the assembled lasagne for six hours before baking."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-mary-berry-s-lasagne-al-forno.webp",
       "credit": "BBC Food / Mary Berry",
       "url": "https://www.bbc.co.uk/food/recipes/mary_berrys_lasagne_al_16923"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "minted-cucumber-salad",
@@ -2075,7 +2083,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 70,
-    "timing": "Prep: 20 min, Cook: 0 min, Total: 70 min",
     "tags": [
       "salad",
       "vegetarian",
@@ -2106,7 +2113,7 @@
       "kcal": 108,
       "protein": 1,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Once Upon a Chef",
@@ -2119,14 +2126,16 @@
       ]
     },
     "notes": [
-      "Scaled by two thirds from six; original bookmark redirects to updated cucumber salad. Includes 50 minutes draining and resting beyond prep."
+      "Allow 50 minutes for draining and chilling in addition to preparation."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-minted-cucumber-salad.webp",
       "credit": "Once Upon a Chef",
       "url": "https://www.onceuponachef.com/recipes/minted-cucumber-salad.html"
-    }
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 0
   },
   {
     "id": "nearly-restaurant-style-chicken-saag",
@@ -2135,7 +2144,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 40,
-    "timing": "Prep: 20 min, Cook: 20 min, Total: 40 min",
     "tags": [
       "Indian",
       "curry"
@@ -2178,7 +2186,7 @@
       "kcal": 435,
       "protein": 35,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Glebe Kitchen",
@@ -2191,14 +2199,16 @@
       ]
     },
     "notes": [
-      "Onion volume converted approximately; source leaves some water/oil available to adjust consistency."
+      "Adjust the sauce consistency with water or stock as needed."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-nearly-restaurant-style-chicken-saag.webp",
       "credit": "Glebe Kitchen",
       "url": "https://glebekitchen.com/nearly-restaurant-style-chicken-saag-curry/"
-    }
+    },
+    "prepMinutes": 20,
+    "cookMinutes": 20
   },
   {
     "id": "pea-and-spinach-pasta",
@@ -2207,7 +2217,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "pasta",
       "midweek"
@@ -2240,10 +2249,10 @@
       "kcal": 570,
       "protein": 24,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes pasta dry weight, peas, olive oil and Parmesan. Approximate; varies with brands and preparation."
+      "basis": "Includes pasta dry weight, peas, olive oil and Parmesan. Approximate; varies with brands and preparation."
     },
     "source": {
-      "name": "Viva / NZ Herald",
+      "name": "Viva (NZ Herald)",
       "detail": "Recipe source",
       "links": [
         {
@@ -2252,24 +2261,23 @@
         }
       ]
     },
-    "notes": [
-      "Cup weights are approximate, especially loosely packed herbs."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-pea-and-spinach-pasta.webp",
       "credit": "Viva / NZ Herald",
       "url": "https://www.viva.co.nz/article/food-drink/pea-spinach-pasta-recipe/"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "peri-peri-rice-bake",
-    "title": "Peri peri rice bake",
+    "title": "Peri-peri rice bake",
     "category": "chicken",
     "yield": "4 portions",
     "servings": 4,
-    "totalMinutes": null,
-    "timing": "Cook: 30 min",
+    "totalMinutes": 30,
     "tags": [
       "peri-peri",
       "rice",
@@ -2281,8 +2289,8 @@
         "items": [
           "500 g boneless skinless chicken thighs",
           "½ tbsp extra virgin olive oil (plus pan oil if required)",
-          "2 tbsp peri peri rub (1 for chicken and 1 for rice, per method)",
-          "1–2 tbsp peri peri sauce plus extra to brush",
+          "2 tbsp peri-peri rub (1 for chicken and 1 for rice, per method)",
+          "1–2 tbsp peri-peri sauce plus extra to brush",
           "1 onion, chopped",
           "2 peppers, chopped",
           "250 g dry basmati rice",
@@ -2303,7 +2311,7 @@
       "kcal": 490,
       "protein": 28,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes chicken thigh, dry rice, measured oil and sauce; excludes any optional extra oil. Approximate; varies with brands and preparation."
+      "basis": "Includes chicken thigh, dry rice, measured oil and sauce; excludes any optional extra oil. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Good Bite",
@@ -2315,15 +2323,15 @@
         }
       ]
     },
-    "notes": [
-      "Source ingredient card lists 1 tbsp rub, but method calls for two. Adapted: 2 tbsp."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-peri-peri-rice-bake.webp",
       "credit": "The Good Bite",
       "url": "https://www.thegoodbite.co.uk/recipes/peri-peri-rice-bake/"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   },
   {
     "id": "quinoa-superfood-salad",
@@ -2332,7 +2340,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 30,
-    "timing": "Prep: 15 min, Cook: 15 min, Total: 30 min",
     "tags": [
       "vegan",
       "quinoa",
@@ -2376,7 +2383,7 @@
       "kcal": 342,
       "protein": 10,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Lazy Cat Kitchen",
@@ -2388,15 +2395,15 @@
         }
       ]
     },
-    "notes": [
-      "Cup weights are approximate; retain the source water ratio by volume."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-quinoa-superfood-salad.webp",
       "credit": "Lazy Cat Kitchen",
       "url": "https://www.lazycatkitchen.com/quinoa-superfood-salad/"
-    }
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 15
   },
   {
     "id": "risotto-bianco-tomatoes-basil",
@@ -2405,7 +2412,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 40,
-    "timing": "Prep: 10 min, Cook: 30 min, Total: 40 min",
     "tags": [
       "Italian",
       "risotto"
@@ -2447,7 +2453,7 @@
       "kcal": 1215,
       "protein": 16,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; counts all 200 ml tomato oil plus a tablespoon of cooking oil, butter, rice and Parmesan. Actual calories will be lower if some tomato oil is left behind. Approximate; varies with brands and preparation."
+      "basis": "Counts all 200 ml tomato oil plus a tablespoon of cooking oil, butter, rice and Parmesan. Actual calories will be lower if some tomato oil is left behind. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Bosh",
@@ -2460,24 +2466,25 @@
       ]
     },
     "notes": [
-      "Original yield: 2; scaled to four portions where needed.",
-      "Use vegetable stock and vegetarian hard cheese for a vegetarian meal. The sauce oil quantity is faithfully scaled from the book; use less if desired."
+      "Use vegetable stock and vegetarian hard cheese for a vegetarian meal.",
+      "Use less olive oil in the tomato topping if preferred."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-risotto-bianco-tomatoes-basil.webp",
       "credit": "Bosh · The Bristol Cook Book, p. 41 (Meze Publishing, 2016)",
       "url": "https://www.tgjonesonline.co.uk/product/kate-eddison/the-bristol-cook-book--a-celebration-of-the-amazing-food-and-drink-on-our-doorstep/15508533"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 30
   },
   {
     "id": "roasted-red-pepper-sweet-potato-and-smoked-paprika-soup",
-    "title": "Roasted red pepper sweet potato and smoked paprika soup",
+    "title": "Roasted red pepper, sweet potato and smoked paprika soup",
     "category": "soups",
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 40,
-    "timing": "Prep: 10 min, Cook: 30 min, Total: 40 min",
     "tags": [
       "soup",
       "roast",
@@ -2509,10 +2516,10 @@
       "kcal": 491,
       "protein": 9,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
-      "name": "Good Food / Emma Freud",
+      "name": "Emma Freud (Good Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -2521,15 +2528,15 @@
         }
       ]
     },
-    "notes": [
-      "Scaled x2."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-roasted-red-pepper-sweet-potato-and-smoked-paprika-soup.webp",
       "credit": "Good Food / Emma Freud",
       "url": "https://www.bbcgoodfood.com/recipes/roasted-red-pepper-sweet-potato-smoked-paprika-soup"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 30
   },
   {
     "id": "salt-and-chilli-edamame",
@@ -2538,7 +2545,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 10,
-    "timing": "Prep: 3 min, Cook: 7 min, Total: 10 min",
     "tags": [
       "Japanese",
       "vegan",
@@ -2564,7 +2570,7 @@
       "kcal": 82,
       "protein": 7,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Feast Glorious Feast",
@@ -2576,15 +2582,15 @@
         }
       ]
     },
-    "notes": [
-      "Retained original yield."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-salt-and-chilli-edamame.webp",
       "credit": "Feast Glorious Feast",
       "url": "https://feastgloriousfeast.com/salt-chilli-edamame/"
-    }
+    },
+    "prepMinutes": 3,
+    "cookMinutes": 7
   },
   {
     "id": "slow-cooker-chicken-burrito-bowls",
@@ -2593,7 +2599,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 370,
-    "timing": "Prep: 10 min, Cook: 360 min, Total: 370 min",
     "tags": [
       "Mexican-inspired",
       "slow-cooker",
@@ -2640,7 +2645,7 @@
       }
     ],
     "method": [
-      "Combine the chicken, onion, chilli, passata, tomatoes and chicken spices in a slow cooker. Cover and cook 4–6 hours low or 2–3 hours high until tender and cooked through.",
+      "Combine the chicken, onion, chilli, passata, tomatoes and chicken spices in a slow cooker. Cover and cook 4–6 hours on low or 2–3 hours on high until tender and cooked through.",
       "Shred chicken with two forks. Warm drained beans with some hot cooking juices; return meat to sauce.",
       "Grate or pulse cauliflower into rice-sized pieces. Fry in oil for 7–10 minutes until tender, season with the cauliflower spices.",
       "Build four bowls with cauliflower rice, chicken, beans, tomatoes and avocado; add yoghurt and lime if desired."
@@ -2649,7 +2654,7 @@
       "kcal": 376,
       "protein": 30.8,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "A Sweet Pea Chef",
@@ -2662,14 +2667,16 @@
       ]
     },
     "notes": [
-      "Scaled x2/3 and rounded fresh produce; use slow cooker recommended minimum fill."
+      "Check the minimum fill level recommended for your slow cooker."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-slow-cooker-chicken-burrito-bowls.webp",
       "credit": "A Sweet Pea Chef",
       "url": "https://www.asweetpeachef.com/slow-cooker-chicken-burrito-bowls/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 360
   },
   {
     "id": "slow-cooker-chicken-curry",
@@ -2678,7 +2685,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 245,
-    "timing": "Prep: 5 min, Cook: 240 min, Total: 245 min",
     "tags": [
       "Indian-inspired",
       "slow-cooker",
@@ -2703,14 +2709,14 @@
     ],
     "method": [
       "Add everything except garam masala to a suitably sized slow cooker and mix.",
-      "Cover and cook 4 hours on HIGH or at least 6 hours on LOW until chicken is cooked and tender.",
+      "Cover and cook 4 hours on high or at least 6 hours on low until chicken is cooked and tender.",
       "Gently shred chicken with two forks, stir through garam masala and serve."
     ],
     "nutrition": {
       "kcal": 325,
       "protein": 33,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per portion of the curry itself, excluding rice and breads."
+      "basis": "Curry only, excluding rice and breads."
     },
     "source": {
       "name": "Taming Twins",
@@ -2723,14 +2729,16 @@
       ]
     },
     "notes": [
-      "Scaled x2/3. Remaining coconut milk can be reserved for another recipe. Check slow cooker minimum fill level."
+      "Check the minimum fill level recommended for your slow cooker."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-slow-cooker-chicken-curry.webp",
       "credit": "Taming Twins",
       "url": "https://www.tamingtwins.com/slow-cooker-chicken-curry-recipe/#wprm-recipe-container-9695"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 240
   },
   {
     "id": "slow-cooker-jambalaya",
@@ -2739,7 +2747,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 285,
-    "timing": "Prep: 15 min, Cook: 270 min, Total: 285 min",
     "tags": [
       "Cajun",
       "slow-cooker",
@@ -2770,14 +2777,14 @@
     ],
     "method": [
       "Put celery, onion, pepper, garlic, sausage, chicken and spices in a suitable slow cooker. Add tomatoes with juice, stock and parsley.",
-      "Cover and cook on HIGH for four hours. Confirm the liquid is boiling before stirring in raw rice and submerging it.",
+      "Cover and cook on high for four hours. Confirm the liquid is boiling before stirring in raw rice and submerging it.",
       "Cover quickly and continue on high for 20–25 minutes or until rice is tender and liquid absorbed. Stir gently and top with spring onions."
     ],
     "nutrition": {
       "kcal": 350,
       "protein": 10,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch with approximately 200 g smoked sausage; excludes optional chicken thigh (roughly another 40 kcal and 5 g protein per portion if added). Approximate; varies with brands and preparation."
+      "basis": "With approximately 200 g smoked sausage; excludes optional chicken thigh (roughly another 40 kcal and 5 g protein per portion if added). Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Budget Bytes",
@@ -2790,14 +2797,16 @@
       ]
     },
     "notes": [
-      "Scaled by half. Use a suitably sized slow cooker, ensuring safe minimum fill per the manufacturer. If your crock is too large, make original eight-portion batch."
+      "Use a suitably sized slow cooker and follow its minimum fill guidance."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-slow-cooker-jambalaya.webp",
       "credit": "Budget Bytes",
       "url": "https://www.budgetbytes.com/slow-cooker-jambalaya/"
-    }
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 270
   },
   {
     "id": "slow-cooker-peanut-miso-chicken-rice",
@@ -2806,7 +2815,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": "High: 3–4 hours or low: 4–5 hours.",
     "tags": [
       "slow cooker",
       "meal prep",
@@ -2844,10 +2852,10 @@
       "kcal": 460,
       "protein": 42,
       "label": "AI estimate",
-      "basis": "AI estimate (ingredient-based) for chicken and peanut miso cooking sauce only, excluding accompaniments. Based on Tesco raw chicken thighs (161 kcal and 18.3 g protein/100 g), 100% peanut butter (622 kcal and 28.4 g protein/100 g), miso paste and typical condiments; varies with brands and fat retained."
+      "basis": "For chicken and peanut miso cooking sauce only, excluding accompaniments. Based on Tesco raw chicken thighs (161 kcal and 18.3 g protein/100 g), 100% peanut butter (622 kcal and 28.4 g protein/100 g), miso paste and typical condiments; varies with brands and fat retained."
     },
     "source": {
-      "name": "Tom Walsh | Stealth Health Life",
+      "name": "Stealth Health Life",
       "detail": "Slow Cooker Meal Prep, season 2 episode 3",
       "links": [
         {
@@ -2864,13 +2872,13 @@
         }
       ]
     },
-    "notes": [
-      "Original yield: 7; scaled to four portions where needed.",
-      "Scaled by 4/7 from the seven containers in the screenshot; amounts rounded. Prepared as standalone chicken, omitting rice and any separate serving sauce. The peanut miso cooking sauce is retained because it flavours the chicken itself."
-    ],
+    "notes": [],
     "servingIdeas": [
-      "Serve with rice, in wraps or on salads. Accompaniments are not included in the ingredients or nutrition."
-    ]
+      "Serve with rice, in wraps or on salads."
+    ],
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "totalLabel": "3–4 hr on high or 4–5 hr on low"
   },
   {
     "id": "slow-cooker-soy-honey-chicken-rice",
@@ -2879,7 +2887,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": "High: 4–5 hours; low: 5+ hours; plus 15–20 minutes thickening.",
     "tags": [
       "slow cooker",
       "meal prep",
@@ -2915,10 +2922,10 @@
       "kcal": 330,
       "protein": 32,
       "label": "AI estimate",
-      "basis": "AI estimate (ingredient-based) for chicken and cooking juices only, excluding rice and yum yum sauce. Based on Tesco raw chicken thigh fillets (161 kcal and 18.3 g protein/100 g) and typical condiments; varies with brands and fat retained."
+      "basis": "For chicken and cooking juices only, excluding rice and yum yum sauce. Based on Tesco raw chicken thigh fillets (161 kcal and 18.3 g protein/100 g) and typical condiments; varies with brands and fat retained."
     },
     "source": {
-      "name": "Tom Walsh | Stealth Health Life",
+      "name": "Stealth Health Life",
       "detail": "Slow Cooker Meal Prep, season 2 episode 7",
       "links": [
         {
@@ -2936,12 +2943,14 @@
       ]
     },
     "notes": [
-      "Original yield: 8; scaled to four portions where needed.",
-      "Prepared as standalone chicken as a standalone preparation, omitting the separate yum yum sauce and rice."
+      "Allow an extra 15–20 minutes to thicken the sauce."
     ],
     "servingIdeas": [
-      "Serve with rice, in wraps or on salads. These accompaniments are optional and not included in the ingredients or nutrition."
-    ]
+      "Serve with rice, in wraps or on salads."
+    ],
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "totalLabel": "4 hr 15 min+ (slow cooker)"
   },
   {
     "id": "spicy-chorizo-butter-beans",
@@ -2950,7 +2959,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 20,
-    "timing": "Prep: 5 min, Cook: 15 min, Total: 20 min",
     "tags": [
       "one-pan",
       "quick",
@@ -2986,7 +2994,7 @@
       "kcal": 466,
       "protein": 47,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo."
+      "basis": ""
     },
     "source": {
       "name": "Emily English",
@@ -3006,15 +3014,15 @@
         }
       ]
     },
-    "notes": [
-      "Original yield: 2; scaled to four portions where needed."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-spicy-chorizo-butter-beans.webp",
       "credit": "Emily English · So Good Express, p. 138",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 5,
+    "cookMinutes": 15
   },
   {
     "id": "spicy-kimchi-chicken-ramen",
@@ -3023,7 +3031,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "Korean-inspired",
       "ramen",
@@ -3048,7 +3055,7 @@
       }
     ],
     "method": [
-      "Combine chicken, kimchi, garlic, ginger, stock, gochujang, soy and honey in a saucepan. Bring to simmer, cover and gently cook 20 minutes.",
+      "Combine chicken, kimchi, garlic, ginger, stock, gochujang, soy and honey in a saucepan. Bring to a simmer, cover and gently cook 20 minutes.",
       "Check chicken is cooked through, remove and shred, discarding bones. Stir sesame oil into the broth off the heat.",
       "Cook and drain noodles per packet; divide into four bowls with shredded chicken. Pour over hot broth and top with spring onion."
     ],
@@ -3056,10 +3063,10 @@
       "kcal": 448,
       "protein": 22.4,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
-      "name": "BBC Food / Zena Kamgaing",
+      "name": "Zena Kamgaing (BBC Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -3068,15 +3075,18 @@
         }
       ]
     },
-    "notes": [
-      "Retained source yield; noodle weights from source recipe tip."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-spicy-kimchi-chicken-ramen.webp",
       "credit": "BBC Food / Zena Kamgaing",
       "url": "https://www.bbc.co.uk/food/recipes/spicy_kimchi_chicken_96742"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "prepLabel": "Under 30 min",
+    "cookLabel": "10–30 min",
+    "totalLabel": "Up to 1 hr"
   },
   {
     "id": "spicy-tomato-and-spinach-linguine",
@@ -3085,7 +3095,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 30,
-    "timing": "Prep: 10 min, Cook: 20 min, Total: 30 min",
     "tags": [
       "Italian",
       "pasta",
@@ -3117,7 +3126,7 @@
       "kcal": 550,
       "protein": 16,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes dry linguine, sun-dried tomatoes, oil and Parmesan. Approximate; varies with brands and preparation."
+      "basis": "Includes dry linguine, sun-dried tomatoes, oil and Parmesan. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Tipps in the Kitch",
@@ -3129,15 +3138,15 @@
         }
       ]
     },
-    "notes": [
-      "Scaled x1.6 from midpoint of the source 2–3 portions; cup weights and rounded quantities approximate."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-spicy-tomato-and-spinach-linguine.webp",
       "credit": "Tipps in the Kitch",
       "url": "https://www.tippsinthekitch.com/spicy-tomato-spinach-linguine/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 20
   },
   {
     "id": "thai-glass-noodle-salad-with-chicken",
@@ -3146,7 +3155,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 45,
-    "timing": "Prep: 15 min, Cook: 30 min, Total: 45 min",
     "tags": [
       "Thai",
       "noodles",
@@ -3184,7 +3192,7 @@
       "kcal": 275,
       "protein": 22,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; includes glass noodles, chicken, mince, dried shrimp and dressing. Approximate; varies with brands and preparation."
+      "basis": "Includes glass noodles, chicken, mince, dried shrimp and dressing. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "Simply Suwanee",
@@ -3192,19 +3200,21 @@
       "links": [
         {
           "label": "Original recipe",
-          "url": "https://www.simplysuwanee.com/thai-glass-noodle-recipe-yum-woon-sen/"
+          "url": "https://www.simplysuwanee.com/thai-glass-noodles-salad-with-chicken-gai-yum-woon-sen/"
         }
       ]
     },
     "notes": [
-      "Scaled x0.8. Adapted: the glass noodles and 2½ tbsp dried shrimp after the source gave inconsistent measurements and noodle terms. Adjust heat to taste."
+      "Adjust the chilli heat to taste."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-thai-glass-noodle-salad-with-chicken.webp",
       "credit": "Simply Suwanee",
-      "url": "https://www.simplysuwanee.com/thai-glass-noodle-recipe-yum-woon-sen/"
-    }
+      "url": "https://www.simplysuwanee.com/thai-glass-noodles-salad-with-chicken-gai-yum-woon-sen/"
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 30
   },
   {
     "id": "thai-style-weeping-steak-bowls",
@@ -3213,7 +3223,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 15,
-    "timing": "Prep: 10 min, Cook: 5 min, Total: 15 min",
     "tags": [
       "Thai-inspired",
       "noodles",
@@ -3269,7 +3278,7 @@
       "kcal": 464,
       "protein": 42,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate from supplied photo; excludes optional toppings."
+      "basis": "Excludes optional toppings."
     },
     "source": {
       "name": "Emily English",
@@ -3290,15 +3299,16 @@
       ]
     },
     "notes": [
-      "Original yield: 2; scaled to four portions where needed.",
-      "The original cooking time does not include the five-minute rest or extra batches."
+      "Rest the steaks for five minutes before slicing; allow extra time if cooking in batches."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-thai-style-weeping-steak-bowls.webp",
       "credit": "Emily English · So Good Express, p. 113",
       "url": "https://www.emilyenglish.com/"
-    }
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 5
   },
   {
     "id": "thai-tom-yum-soup",
@@ -3307,7 +3317,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": 30,
-    "timing": "Prep: 12 min, Cook: 18 min, Total: 30 min",
     "tags": [
       "Thai",
       "soup",
@@ -3346,7 +3355,7 @@
       "kcal": 145,
       "protein": 10,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the batch; assumes about 150 g total edible prawns and full-fat coconut milk; excludes optional oil and sugar. Approximate; varies with brands and preparation."
+      "basis": "Assumes about 150 g total edible prawns and full-fat coconut milk; excludes optional oil and sugar. Approximate; varies with brands and preparation."
     },
     "source": {
       "name": "The Spruce Eats",
@@ -3358,15 +3367,15 @@
         }
       ]
     },
-    "notes": [
-      "Use the source batch as four generous main bowls; mushroom cup conversion approximate."
-    ],
+    "notes": [],
     "servingIdeas": [],
     "image": {
       "src": "food-thai-tom-yum-soup.webp",
       "credit": "The Spruce Eats",
       "url": "https://www.thespruceeats.com/tom-yum-soup-best-3217653"
-    }
+    },
+    "prepMinutes": 12,
+    "cookMinutes": 18
   },
   {
     "id": "vegetable-noodle-soup-bowl",
@@ -3375,7 +3384,6 @@
     "yield": "4 portions",
     "servings": 4,
     "totalMinutes": null,
-    "timing": null,
     "tags": [
       "Asian-inspired",
       "soup",
@@ -3411,10 +3419,10 @@
       "kcal": 80,
       "protein": 3,
       "label": "AI estimate",
-      "basis": "AI estimate based on the saved ingredients and typical food composition values. One-quarter of the saved light soup batch; includes 35 g total dry egg noodles and stock. No additional toppings. Approximate; varies with brands and preparation."
+      "basis": "Includes 35 g total dry egg noodles and stock. No additional toppings. Approximate; varies with brands and preparation."
     },
     "source": {
-      "name": "BBC Food / Mary Berry",
+      "name": "Mary Berry (BBC Food)",
       "detail": "Recipe source",
       "links": [
         {
@@ -3424,14 +3432,19 @@
       ]
     },
     "notes": [
-      "Scaled x2/3; this is a light starter/lunch, not a substantial noodle main."
+      "A light lunch or starter. Make the broth in advance if desired, but add noodles and pak choi just before serving."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-vegetable-noodle-soup-bowl.webp",
       "credit": "BBC Food / Mary Berry",
       "url": "https://www.bbc.co.uk/food/recipes/vegetable_noodle_soup_97669"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "prepLabel": "Under 30 min",
+    "cookLabel": "10–30 min",
+    "totalLabel": "Up to 1 hr"
   },
   {
     "id": "warm-new-potato-salad",
@@ -3439,8 +3452,7 @@
     "category": "salads",
     "yield": "4 portions",
     "servings": 4,
-    "totalMinutes": null,
-    "timing": "Cook: 15 min",
+    "totalMinutes": 15,
     "tags": [
       "British",
       "vegetarian",
@@ -3468,7 +3480,7 @@
       "kcal": 219,
       "protein": 3,
       "label": "Publisher estimate",
-      "basis": "Publisher estimate per original portion, retained for the saved proportional recipe; actual values vary with brands and preparation."
+      "basis": ""
     },
     "source": {
       "name": "Good Food",
@@ -3481,13 +3493,15 @@
       ]
     },
     "notes": [
-      "The source timing header differs from the method; follow the method."
+      "Rest the dressed potatoes for 15 minutes before serving."
     ],
     "servingIdeas": [],
     "image": {
       "src": "food-warm-new-potato-salad.webp",
       "credit": "Good Food",
       "url": "https://www.bbcgoodfood.com/recipes/warm-potato-salad"
-    }
+    },
+    "prepMinutes": null,
+    "cookMinutes": null
   }
 ]
