@@ -30,8 +30,8 @@
 .book .controls input,.book .controls select{border-color:var(--rule);background:var(--surface);color:var(--ink);border-radius:3px}
 .book .controls input{width:300px}
 .book .count{opacity:1;color:var(--muted)}
-.book .book-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));columns:auto;gap:22px 48px;align-items:start;padding-bottom:42px;column-rule:none}
-.book .chapter{padding:20px 0 4px;break-inside:auto}
+.book .book-grid{display:block;columns:2;column-gap:48px;padding-bottom:42px;column-rule:1px solid var(--rule)}
+.book .chapter{padding:20px 0 16px;break-inside:avoid-column}
 .book .chapter h2{font-family:var(--display);font-size:clamp(32px,4vw,44px);font-weight:var(--heading-weight);font-style:normal;color:var(--accent);border-bottom:2px solid var(--accent);padding:0 0 12px;letter-spacing:-.035em}
 .book .book-row{display:flex;align-items:center;gap:15px;border-bottom:1px solid var(--rule);padding:13px 0;min-height:94px}
 .book .thumbnail{flex:0 0 98px;height:82px;overflow:hidden;display:block}
@@ -54,8 +54,8 @@
 .book .detail-credit a,.book .back{color:var(--accent)}
 .book .nutrition{color:var(--muted);opacity:1}
 .book .footer{border-top:1px solid var(--rule);opacity:1;color:var(--muted);padding-top:20px}
-@media(max-width:800px){.book .book-grid{gap:18px 30px}.book .controls input{width:100%}.book .section-intro{align-items:flex-start}}
-@media(max-width:550px){.book .site-name{font-size:40px}.book .section-intro{padding:24px 0 12px;gap:16px}.book .book-grid{grid-template-columns:1fr;gap:7px}.book .chapter{padding-top:18px}.book .book-row{gap:12px;min-height:82px;padding:11px 0}.book .thumbnail{flex:0 0 78px;height:71px}.book .book-row .list-name{font-size:24px}.book .chapter h2{font-size:35px}.switcher{gap:6px;padding:10px 8px}.switcher button{font-size:12px;padding:7px 9px}.switcher button span{width:11px;height:11px}.book .details .summary span strong{font-size:25px}}
+@media(max-width:800px){.book .book-grid{column-gap:30px}.book .controls input{width:100%}.book .section-intro{align-items:flex-start}}
+@media(max-width:550px){.book .site-name{font-size:40px}.book .section-intro{padding:24px 0 12px;gap:16px}.book .book-grid{columns:1;column-rule:none}.book .chapter{padding-top:18px}.book .book-row{gap:12px;min-height:82px;padding:11px 0}.book .thumbnail{flex:0 0 78px;height:71px}.book .book-row .list-name{font-size:24px}.book .chapter h2{font-size:35px}.switcher{gap:6px;padding:10px 8px}.switcher button{font-size:12px;padding:7px 9px}.switcher button span{width:11px;height:11px}.book .details .summary span strong{font-size:25px}}
 @media print{.book .book-photo img{max-height:180px;width:auto}.book .thumbnail{display:none}}
 </style></head><body><header class="switcher" aria-label="Cookbook font and colour options"><strong>Compare styles</strong><button data-theme="olive" aria-pressed="true"><span style="--swatch:#5b6d43"></span>Olive &amp; oat</button><button data-theme="claret" aria-pressed="false"><span style="--swatch:#863a47"></span>Claret &amp; cream</button><button data-theme="blue" aria-pressed="false"><span style="--swatch:#2b568a"></span>Blue &amp; porcelain</button><button data-theme="saffron" aria-pressed="false"><span style="--swatch:#935125"></span>Saffron &amp; parchment</button><a href="./">Current cookbook</a></header><main id="stage" class="shell book olive"><p style="padding:25px">Loading recipes…</p></main><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
