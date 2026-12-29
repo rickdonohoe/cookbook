@@ -12,13 +12,13 @@ const ratings=()=>recipes.filter(r=>valid(record(r)?.rating));
 const skipped=()=>recipes.filter(r=>record(r)?.skipped===true);
 const completed=()=>ratings().length+skipped().length;
 function save(){try{localStorage.setItem(key,JSON.stringify(state));storageOK=true}catch{storageOK=false;status.textContent='This browser could not save your progress. Copy your ratings before closing the page.'}}
-function setIndex(index){idx=Math.min(recipes.length,Math.max(0,index));state.current=recipes[idx]?.id||'finished';save();render()}
+function setIndex(index){idx=Math.min(recipes.length,Math.max(0,index));state.current=recipes[idx]?.id||'finished';save();render();const heading=el.querySelector('h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}
 function settlePhoto(img){if(!(img instanceof HTMLImageElement)||!img.complete)return;const frame=img.closest('.photo-frame');if(!frame)return;frame.classList.toggle('photo-ready',img.naturalWidth>0);frame.classList.toggle('photo-failed',!img.naturalWidth)}
 el.addEventListener('load',e=>settlePhoto(e.target),true);
 el.addEventListener('error',e=>settlePhoto(e.target),true);
 function render(){
  const total=recipes.length,done=completed(),r=recipes[idx];
- const progress='<div class="rating-progress"><div><strong>'+done+' of '+total+' reviewed</strong><span>'+ratings().length+' rated'+(skipped().length?', '+skipped().length+' skipped':'')+'</span></div><progress max="'+total+'" value="'+done+'"></progress></div>';
+ const progress='<div class="rating-progress"><div><strong>'+done+' of '+total+' reviewed</strong><span>'+ratings().length+' rated'+(skipped().length?', '+skipped().length+' skipped':'')+'</span></div><progress aria-label="Recipes reviewed" max="'+total+'" value="'+done+'"></progress></div>';
  if(!r){el.innerHTML=progress+'<section class="rating-finished"><h1>'+ (done===total?'All recipes reviewed':'End of the list')+'</h1><p>'+ratings().length+' ratings ready to copy. '+(skipped().length?'Skipped recipes remain unrated.':'')+'</p><div class="rating-actions"><button data-action="copy" class="primary">Copy ratings</button><button data-action="back">Previous recipe</button><button data-action="unreviewed">Review unreviewed recipes</button><button data-action="review">Review from the beginning</button></div></section>'+(!storageOK?'<p>Progress could not be saved. Copy your ratings before closing.</p>':'');return}
  const entry=record(r);const rating=valid(entry?.rating)?entry.rating:undefined;const saved=typeof r.rickRating==='number'?r.rickRating:null;
  const wh=r.image&&sizes[r.image.src],orientation=wh&&wh[0]/wh[1]<.9?'portrait':'landscape';

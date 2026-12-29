@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#344b32">
 <title>Rate recipes | Rick’s Cookbook</title>
-<link rel="stylesheet" href="./style-v5.css?v=skeleton-20261228"><link rel="stylesheet" href="./charlotte.css?v=skeleton-20261228"><script defer src="./charlotte.js?v=skeleton-20261228"></script>
+<meta name="apple-mobile-web-app-title" content="Cookbook">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg"><link rel="icon" sizes="any" href="./favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="preload" href="./font-barlow-condensed-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./font-dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./font-dm-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="./style-v5.css?v=kitchen-20261229"><link rel="stylesheet" href="./charlotte.css?v=kitchen-20261229"><script defer src="./charlotte.js?v=kitchen-20261229"></script>
 </head>
 <body data-design="market" class="rating-page">
+<a class="skip-link" href="#rating-app">Skip to recipe rating</a>
 <header class="site-head"><div class="head-inner"><a class="wordmark" href="./">Rick’s Cookbook</a><nav><a href="./">Cookbook</a><button id="copy-rating" type="button">Copy ratings</button></nav></div></header>
-<main id="rating-app" class="rating-app"><p>Loading recipes…</p></main>
+<main tabindex="-1" id="rating-app" class="rating-app"><p>Loading recipes…</p></main>
 <div id="rating-status" class="rating-status" role="status" aria-live="polite"></div>
 <dialog id="export-ratings"><form method="dialog"><h2>Your ratings</h2><p>Copy this list into your chat with Rick’s cookbook assistant.</p><textarea id="ratings-text" rows="10" readonly aria-label="Ratings to copy"></textarea><div class="dialog-actions"><button value="close">Close</button><button id="copy-summary" type="button">Copy list</button></div></form></dialog>
 </body>
