@@ -522,13 +522,13 @@
       {
         "name": "Koftas",
         "items": [
-          "6 Medjool dates, pitted",
+          "6 standard dates, pitted",
           "1 small red onion, roughly chopped",
           "1 tsp garlic granules",
           "Small handful parsley",
           "Small handful coriander",
           "500 g chicken mince (5% fat)",
-          "1½ tbsp Middle Eastern or Moroccan spice blend (ras el hanout or baharat)",
+          "1½ tbsp baharat",
           "Olive oil, for brushing",
           "Salt and black pepper"
         ]
@@ -545,27 +545,31 @@
         "name": "Butter bean and tomato salad",
         "items": [
           "1 x 400 g tin butter beans, drained and rinsed",
-          "200 g cherry tomatoes, halved",
-          "1 tbsp olive oil",
-          "Juice of ½ lemon, plus wedges to serve",
-          "Small handful parsley",
+          "250 g cherry tomatoes, halved",
+          "½ cucumber, diced",
+          "½ red onion, finely sliced",
+          "75 g pomegranate seeds",
+          "100 g feta, crumbled",
+          "Handful of parsley",
+          "Handful of mint",
+          "Drizzle of extra virgin olive oil",
           "Salt and black pepper"
         ]
       }
     ],
     "method": [
       "Heat oven to 220°C/200°C fan, the grill to high, or air fryer to 200°C.",
-      "Pulse dates, onion, garlic granules and herbs in a food processor. Mix with chicken mince, spice blend, salt and pepper. Form 12 small koftas.",
+      "Pulse the dates, onion, garlic granules and herbs in a food processor. Mix with the chicken mince, baharat, salt and pepper. Form 12 small koftas.",
       "Arrange on a lined tray and brush with oil. Bake 10–12 minutes, or grill/air-fry 8–10 minutes, turning halfway, until fully cooked.",
       "Stir the garlic yoghurt ingredients together.",
-      "Toss the butter beans, tomatoes, olive oil, lemon juice, parsley and seasoning.",
-      "Serve three koftas per person alongside the yoghurt, salad and lemon wedges."
+      "Combine the butter beans, tomatoes, cucumber, onion, pomegranate, parsley and mint. Drizzle with olive oil, season with salt and pepper and fold in the feta.",
+      "Serve three koftas per person with the garlic yoghurt and salad."
     ],
     "nutrition": {
-      "kcal": 464,
-      "protein": 34,
-      "label": "Publisher estimate",
-      "basis": "Including the yoghurt and salad."
+      "kcal": 450,
+      "protein": 39,
+      "label": "AI estimate",
+      "basis": "AI estimate for the adapted recipe including the salad and yoghurt; assumes 50 g dates, 240 g drained butter beans, low-fat Greek yoghurt and about 20 g olive oil across the batch."
     },
     "source": {
       "name": "Emily English",
@@ -653,14 +657,14 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 9,
     "image": {
       "src": "food-chicken-and-leek-soup.webp",
       "credit": "Craving Home Cooked",
       "url": "https://cravinghomecooked.com/chicken-and-leek-soup/"
     },
     "prepMinutes": 15,
-    "cookMinutes": 30,
-    "rickRating": 9
+    "cookMinutes": 30
   },
   {
     "id": "chicken-salad-with-creamy-miso-peanut-sauce",
@@ -1660,9 +1664,9 @@
       "Use a large pan or cook the chicken in batches."
     ],
     "servingIdeas": [],
+    "rickRating": 4,
     "prepMinutes": null,
-    "cookMinutes": null,
-    "rickRating": 4
+    "cookMinutes": null
   },
   {
     "id": "gochujang-chicken-noodle-traybake",
@@ -1719,14 +1723,14 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 3,
     "image": {
       "src": "food-gochujang-chicken-noodle-traybake.webp",
       "credit": "Jamie Oliver",
       "url": "https://www.jamieoliver.com/recipes/chicken/gochujang-chicken-noodle-traybake"
     },
     "prepMinutes": null,
-    "cookMinutes": null,
-    "rickRating": 3
+    "cookMinutes": null
   },
   {
     "id": "gochujang-chicken-thighs",
@@ -2345,14 +2349,14 @@
     },
     "notes": [],
     "servingIdeas": [],
+    "rickRating": 6,
     "image": {
       "src": "food-peri-peri-rice-bake.webp",
       "credit": "The Good Bite",
       "url": "https://www.thegoodbite.co.uk/recipes/peri-peri-rice-bake/"
     },
     "prepMinutes": null,
-    "cookMinutes": null,
-    "rickRating": 6
+    "cookMinutes": null
   },
   {
     "id": "quinoa-superfood-salad",
