@@ -659,7 +659,8 @@
       "url": "https://cravinghomecooked.com/chicken-and-leek-soup/"
     },
     "prepMinutes": 15,
-    "cookMinutes": 30
+    "cookMinutes": 30,
+    "rickRating": 9
   },
   {
     "id": "chicken-salad-with-creamy-miso-peanut-sauce",
@@ -1134,7 +1135,7 @@
       "Ideal as a snack or as part of a larger meal."
     ],
     "servingIdeas": [],
-    "rickRating": 2,
+    "rickRating": 4,
     "image": {
       "src": "food-crispy-baked-chicken-wings.webp",
       "credit": "The Cookie Rookie",
@@ -1660,7 +1661,8 @@
     ],
     "servingIdeas": [],
     "prepMinutes": null,
-    "cookMinutes": null
+    "cookMinutes": null,
+    "rickRating": 4
   },
   {
     "id": "gochujang-chicken-noodle-traybake",
@@ -1723,7 +1725,8 @@
       "url": "https://www.jamieoliver.com/recipes/chicken/gochujang-chicken-noodle-traybake"
     },
     "prepMinutes": null,
-    "cookMinutes": null
+    "cookMinutes": null,
+    "rickRating": 3
   },
   {
     "id": "gochujang-chicken-thighs",
@@ -2348,7 +2351,8 @@
       "url": "https://www.thegoodbite.co.uk/recipes/peri-peri-rice-bake/"
     },
     "prepMinutes": null,
-    "cookMinutes": null
+    "cookMinutes": null,
+    "rickRating": 6
   },
   {
     "id": "quinoa-superfood-salad",
